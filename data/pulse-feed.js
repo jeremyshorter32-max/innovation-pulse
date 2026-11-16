@@ -65,7 +65,7 @@ window.PULSE_FEED = {
     "ink": "#5E6E32"
    }
   ],
-  "updated_at": "2026-11-09T11:00+04:00",
+  "updated_at": "2026-11-16T12:05+04:00",
   "verticals": [
    {
     "id": "development",
@@ -100,6 +100,5118 @@ window.PULSE_FEED = {
   ]
  },
  "editions": [
+  {
+   "id": "2026-W47",
+   "label": "Week 47 · 16 Nov 2026",
+   "published_at": "2026-11-16T12:05+04:00",
+   "period": {
+    "from": "2026-11-09",
+    "to": "2026-11-16"
+   },
+   "stories_scanned": 2670,
+   "distinct_events": 1499,
+   "signals": {
+    "volume": {
+     "proptech": 301,
+     "ai": 358,
+     "sustainability": 115,
+     "construction": 88,
+     "mobility": 95,
+     "robotics": 161,
+     "retail": 125,
+     "fintech": 59,
+     "frontier": 76,
+     "work_edu": 121
+    },
+    "deals": {
+     "proptech": 17,
+     "ai": 45,
+     "sustainability": 5,
+     "construction": 2,
+     "mobility": 6,
+     "robotics": 7,
+     "retail": 4,
+     "fintech": 12,
+     "frontier": 4,
+     "work_edu": 2
+    }
+   },
+   "momentum": [
+    {
+     "category": "proptech",
+     "volume": 301,
+     "deals": 17,
+     "avg_prev": 277.5,
+     "change_pct": 8
+    },
+    {
+     "category": "ai",
+     "volume": 358,
+     "deals": 45,
+     "avg_prev": 339.0,
+     "change_pct": 6
+    },
+    {
+     "category": "sustainability",
+     "volume": 115,
+     "deals": 5,
+     "avg_prev": 130.5,
+     "change_pct": -12
+    },
+    {
+     "category": "construction",
+     "volume": 88,
+     "deals": 2,
+     "avg_prev": 89.0,
+     "change_pct": -1
+    },
+    {
+     "category": "mobility",
+     "volume": 95,
+     "deals": 6,
+     "avg_prev": 117.0,
+     "change_pct": -19
+    },
+    {
+     "category": "robotics",
+     "volume": 161,
+     "deals": 7,
+     "avg_prev": 137.5,
+     "change_pct": 17
+    },
+    {
+     "category": "retail",
+     "volume": 125,
+     "deals": 4,
+     "avg_prev": 120.0,
+     "change_pct": 4
+    },
+    {
+     "category": "fintech",
+     "volume": 59,
+     "deals": 12,
+     "avg_prev": 58.0,
+     "change_pct": 2
+    },
+    {
+     "category": "frontier",
+     "volume": 76,
+     "deals": 4,
+     "avg_prev": 78.5,
+     "change_pct": -3
+    },
+    {
+     "category": "work_edu",
+     "volume": 121,
+     "deals": 2,
+     "avg_prev": 128.0,
+     "change_pct": -5
+    }
+   ],
+   "generated_by": "claude",
+   "headline": "Jensen Huang exits Nvidia, shaking AI funding as Gulf AI buildout continues",
+   "takeaways": [
+    "Gulf AI kept moving from deals to infrastructure: HUMAIN secured $666.7M in financing, du launched National HyperAI and Nextgen became an OpenAI partner, extending the execution phase noted last week.",
+    "Robotics was the fastest-growing category (+17% stories), led by Axon's $1.2B Skydio investment, SoftBank's $500M humanoid backing and Zipline's 130,000-a-day drone delivery plan, continuing the shift from demos to real work.",
+    "Jensen Huang's exit from Nvidia unsettled AI funding and chip supply, while regulation kept building (the EU AI Act's December rules, Georgia data-centre politics, California teachers), so governance and supply risk now sit alongside Gulf AI ambitions."
+   ],
+   "trend_watch": [
+    {
+     "trend": "GCC sovereign AI and compute buildout",
+     "status": "steady",
+     "evidence": "HUMAIN's $666.7M infrastructure financing, du's National HyperAI and Nextgen's OpenAI partnership continue last week's shift to delivery."
+    },
+    {
+     "trend": "Gulf real estate capital and development partnerships",
+     "status": "steady",
+     "evidence": "Abu Dhabi transactions hit Dh171 billion, DIP listed in the UAE's first IPO since the war, and Blackstone opened in DIFC; fintech volume +2%."
+    },
+    {
+     "trend": "Humanoid and service robots commercialising",
+     "status": "rising",
+     "evidence": "Robotics stories +17%; SoftBank's $500M Agile Robots push, AGIBOT's 24-hour store trial and Ring's security robot."
+    },
+    {
+     "trend": "Autonomous delivery and AI-managed mobility",
+     "status": "steady",
+     "evidence": "Zipline plans 130,000 daily Arizona drone deliveries and Waymo launches in Las Vegas, but mobility volume fell 19%."
+    },
+    {
+     "trend": "AI regulation and public backlash",
+     "status": "steady",
+     "evidence": "EU AI Act bans start 2 December, Georgia regulators target data-centre gas, and California teachers seek an AI pause."
+    }
+   ],
+   "posts": [
+    {
+     "id": "humaininfraagree6667mfinancingforsaudiai",
+     "category": "ai",
+     "type": "investment",
+     "region": "GCC",
+     "company": "HUMAIN",
+     "amount_usd_m": 666.7,
+     "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+     "summary": "Saudi AI company HUMAIN agreed $666.7M of financing with Infra to fund AI infrastructure in the Kingdom.",
+     "why_it_matters": "Gulf data-centre buildout is drawing structured finance, raising demand for powered land, cooling and specialist construction capacity.",
+     "source": "Forbes Middle East",
+     "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+     "published": "2026-11-09",
+     "coverage": 9,
+     "also_covered_by": [
+      "ASHARQ AL-AWSAT English",
+      "Arabian Business",
+      "TechAfrica News"
+     ],
+     "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+    },
+    {
+     "id": "dulaunchesnationalhyperaitopowersovereig",
+     "category": "ai",
+     "type": "product",
+     "region": "GCC",
+     "company": "du",
+     "amount_usd_m": null,
+     "headline": "du launches 'National HyperAI' for sovereign AI inference in the UAE",
+     "summary": "UAE telecom operator du launched National HyperAI, a platform for sovereign AI inference and agentic transformation across the country.",
+     "why_it_matters": "Local sovereign AI capacity eases data-residency concerns for running AI on tenant, guest and student data.",
+     "source": "Zawya",
+     "url": "https://www.zawya.com/en/press-release/du-launches-national-hyperai-to-power-sovereign-ai-inference-and-agentic-transformation-across-the-uae-2278108",
+     "published": "2026-11-16",
+     "coverage": 2,
+     "also_covered_by": [
+      "Tbreak UAE"
+     ],
+     "image": "https://media.zawya.com/prod/images/gm_preview/7fc013f74e98-jasim-al-awadi-chief-ict-officer.png"
+    },
+    {
+     "id": "uaesnextgenjoinsopenaiselectpartnertodri",
+     "category": "ai",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "Nextgen",
+     "amount_usd_m": null,
+     "headline": "UAE's Nextgen becomes an OpenAI select partner for sector AI integration",
+     "summary": "Nextgen joined OpenAI's select partner programme to drive AI integration across key sectors in the UAE.",
+     "why_it_matters": "More local OpenAI integrators give UAE property operators nearby partners for deploying AI in leasing, facilities and service.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/amp/story/uae%2Fuaes-nextgen-joins-openai-select-partner-to-drive-ai-integration-across-key-sectors-1.500742148",
+     "published": "2026-11-10",
+     "coverage": 2,
+     "also_covered_by": [
+      "CairoScene"
+     ],
+     "image": "https://media.assettype.com/gulfnews%2F2026-09-29%2Ftor6exej%2FAgentic-AI?rect=0%2C174%2C3161%2C1660&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "globalinvestorsconvergeonireis2026asabud",
+     "category": "proptech",
+     "type": "trend",
+     "region": "GCC",
+     "company": "IREIS 2026",
+     "amount_usd_m": null,
+     "headline": "Abu Dhabi property transactions reach Dh171 billion as investors gather at IREIS",
+     "summary": "Global investors converged on IREIS 2026 as Abu Dhabi property transactions climbed to Dh171 billion.",
+     "why_it_matters": "Record volumes confirm deep demand in Aldar's home market and support launch pacing and pricing confidence.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi/global-investors-converge-on-ireis-2026-as-abu-dhabi-property-transactions-surge-to-dh171-billion-1.500744323",
+     "published": "2026-11-10",
+     "coverage": 3,
+     "also_covered_by": [
+      "Khaleej Times",
+      "Big News Network.com"
+     ],
+     "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Flax9ctyq%2FWhatsApp-Image-2026-11-11-at-10.55.19.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "dubaisdiprisesasmuchas6inuaesfirstiposin",
+     "category": "fintech",
+     "type": "investment",
+     "region": "GCC",
+     "company": "DIP",
+     "amount_usd_m": null,
+     "headline": "Dubai's DIP rises up to 6% on debut in UAE's first IPO since the war",
+     "summary": "Dubai's DIP gained as much as 6% on its debut, the UAE's first IPO since the war.",
+     "why_it_matters": "A reopened UAE IPO window gives real estate and asset platforms a route to recycle capital.",
+     "source": "Bloomberg.com",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-11/dubai-s-dip-rises-as-much-as-6-after-uae-s-first-post-war-ipo",
+     "published": "2026-11-09",
+     "coverage": 18,
+     "also_covered_by": [
+      "CNBC",
+      "TechTarget",
+      "AI Magazine"
+     ]
+    },
+    {
+     "id": "blackstoneopensprivatewealthofficeindifc",
+     "category": "fintech",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Blackstone",
+     "amount_usd_m": null,
+     "headline": "Blackstone opens private wealth office in DIFC",
+     "summary": "Blackstone opened a private wealth office in Dubai's DIFC, deepening its presence in Gulf capital markets.",
+     "why_it_matters": "Global managers courting Gulf wealth widen the pool of co-investors and buyers for UAE real estate products.",
+     "source": "PropTech Connect",
+     "url": "https://proptechconnect.com/blackstone-opens-private-wealth-office-in-difc/",
+     "published": "2026-11-10",
+     "coverage": 9,
+     "also_covered_by": [
+      "Mexico Business News",
+      "Batteries News",
+      "Cebu Daily News"
+     ],
+     "image": "https://proptechconnect.com/wp-content/uploads/2026/11/Blackstone.png"
+    },
+    {
+     "id": "alsheraabecomesworldsfirstbuildingtoachi",
+     "category": "proptech",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Al Shera'a",
+     "amount_usd_m": null,
+     "headline": "Al Shera'a becomes first building to earn SPIRE Diamond smart building rating",
+     "summary": "Al Shera'a became the world's first building to achieve the top Diamond rating under the SPIRE smart building certification.",
+     "why_it_matters": "Smart-building certifications are becoming UAE benchmarks that Grade A office tenants may expect in new and existing towers.",
+     "source": "www.wam.ae",
+     "url": "https://www.wam.ae/en/article/c37a8qz-shera%25E2%2580%2599a-becomes-world%25E2%2580%2599s-first-building-achieve",
+     "published": "2026-11-10",
+     "coverage": 7,
+     "also_covered_by": [
+      "semivision",
+      "PR Newswire",
+      "Head Topics"
+     ]
+    },
+    {
+     "id": "dubaisouthopensironmountainsfirstuaelogi",
+     "category": "proptech",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "Iron Mountain",
+     "amount_usd_m": null,
+     "headline": "Iron Mountain opens its first UAE logistics facility at Dubai South",
+     "summary": "Dubai South opened Iron Mountain's first logistics facility in the UAE.",
+     "why_it_matters": "Global logistics firms entering the UAE signal steady demand for industrial and logistics space alongside residential.",
+     "source": "www.wam.ae",
+     "url": "https://www.wam.ae/en/article/c363dd3-dubai-south-opens-iron-mountain%E2%80%99s-first-uae",
+     "published": "2026-11-09",
+     "coverage": 2,
+     "also_covered_by": [
+      "https://www.facilitiesmanagement-now.com/"
+     ]
+    },
+    {
+     "id": "abudhabiactivates332evchargingpointsinpu",
+     "category": "mobility",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "Abu Dhabi",
+     "amount_usd_m": null,
+     "headline": "Abu Dhabi activates 332 EV charging points in public parking",
+     "summary": "Abu Dhabi switched on 332 EV charging points across public parking areas.",
+     "why_it_matters": "Expanding public charging raises resident expectations for EV-ready parking in communities, malls and offices.",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/uae/transport/abu-dhabi-activates-332-ev-charging-points-in-public-parking-areas-1.500743860",
+     "published": "2026-11-11",
+     "coverage": 2,
+     "also_covered_by": [
+      "ARN News Centre"
+     ],
+     "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Fi8nwvcs5%2Fa87c00fe-aff6-4c0a-8de9-e49f4acd3c0e.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+    },
+    {
+     "id": "uaeandchinalaunchsmarttransportcentretod",
+     "category": "mobility",
+     "type": "deployment",
+     "region": "GCC",
+     "company": "UAE and China",
+     "amount_usd_m": null,
+     "headline": "UAE and China launch smart transport centre for EVs and autonomous mobility",
+     "summary": "The UAE and China launched a joint smart transport centre to drive electric and autonomous mobility.",
+     "why_it_matters": "Autonomous transport plans will shape master-plan road design, drop-off zones and parking needs in future communities.",
+     "source": "Fast Company Middle East",
+     "url": "https://fastcompanyme.com/news/uae-and-china-launch-smart-transport-centre-to-drive-ev-and-autonomous-mobility/",
+     "published": "2026-11-12",
+     "coverage": 2,
+     "also_covered_by": [
+      "Logistics Middle East"
+     ],
+     "image": "https://fastcompanyme.com/wp-content/uploads/2026/11/Dubai-launches-UAE-China-Smart-Transport-Centre-to-accelerate-clean-mobility.jpg"
+    },
+    {
+     "id": "saudiarabiasconstructionboomministryissu",
+     "category": "construction",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Saudi Ministry",
+     "amount_usd_m": null,
+     "headline": "Saudi Arabia issues 80,775 construction permits in nine months",
+     "summary": "Saudi Arabia's ministry issued 80,775 building permits in nine months, pointing to a sustained construction boom.",
+     "why_it_matters": "Saudi demand competes for contractors, materials and labour with UAE projects, affecting costs and schedules.",
+     "source": "ARYnews.tv",
+     "url": "https://arynews.tv/saudi-arabias-construction-boom-ministry-issues-80775-permits-in-nine-months",
+     "published": "2026-11-13",
+     "coverage": 2,
+     "also_covered_by": [
+      "وزارة الصحة السعودية"
+     ],
+     "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Saudi-Municipalities-Ministry.jpg"
+    },
+    {
+     "id": "whyglobalhospitalitybrandsarebettingonsa",
+     "category": "retail",
+     "type": "trend",
+     "region": "GCC",
+     "company": "Global hospitality brands",
+     "amount_usd_m": null,
+     "headline": "Global hospitality brands step up bets on Saudi Arabia",
+     "summary": "International hotel groups are expanding in Saudi Arabia, according to Arab News analysis.",
+     "why_it_matters": "Regional competition for hotel brands and operators affects management terms and talent for UAE hospitality assets.",
+     "source": "Arab News",
+     "url": "https://www.arabnews.com/tourism-transport/why-global-hospitality-brands-are-betting-on-saudi-arabia-3011634",
+     "published": "2026-11-12",
+     "coverage": 2,
+     "also_covered_by": [
+      "Travel Daily Media"
+     ],
+     "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794568680170-2c7a6e5c5df41db4.png"
+    },
+    {
+     "id": "asiangovernmentsreacttonvidiaceojensenhu",
+     "category": "frontier",
+     "type": "trend",
+     "region": "Global",
+     "company": "Nvidia",
+     "amount_usd_m": null,
+     "headline": "Governments react as Nvidia CEO Jensen Huang exits",
+     "summary": "Asian governments moved to confirm chip supply commitments after Huang's exit, and VCs say his departure leaves a gap in AI startup funding.",
+     "why_it_matters": "Uncertainty at the main AI chip supplier could affect data-centre timelines and AI costs for property tech projects.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
+     "published": "2026-11-09",
+     "coverage": 11,
+     "also_covered_by": [
+      "Fortune",
+      "Al-Monitor",
+      "Yahoo Finance"
+     ],
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jensen-Huang.jpg?w=1024"
+    },
+    {
+     "id": "utahbasedstartupraises500millionformodul",
+     "category": "ai",
+     "type": "investment",
+     "region": "North America",
+     "company": "Utah-based startup",
+     "amount_usd_m": 500,
+     "headline": "Utah startup raises $500M for modular AI data centres",
+     "summary": "A Utah-based startup raised $500 million to build modular AI data centres.",
+     "why_it_matters": "Modular data centres could fit edge sites in business districts, creating new uses for land and powered plots.",
+     "source": "Bloomberg.com",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-11/utah-based-startup-raises-500-million-for-modular-ai-data-center",
+     "published": "2026-11-09",
+     "coverage": 27,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "VMblog",
+      "Databricks"
+     ]
+    },
+    {
+     "id": "aitrainingstartupmercorvaluedat20billion",
+     "category": "ai",
+     "type": "investment",
+     "region": "Global",
+     "company": "Mercor",
+     "amount_usd_m": null,
+     "headline": "AI training startup Mercor valued at $20 billion in new round",
+     "summary": "Mercor, which supplies expert human training for AI models, reached a $20 billion valuation in its latest round.",
+     "why_it_matters": "Heavy investment in expert AI training points to more capable industry-specific AI tools for property operations.",
+     "source": "Reuters",
+     "url": "https://www.reuters.com/legal/transactional/ai-training-startup-mercor-valued-20-billion-latest-funding-round-2026-11-10/",
+     "published": "2026-11-10",
+     "coverage": 7,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "1 Smart Business Story",
+      "Traders Union"
+     ]
+    },
+    {
+     "id": "euaiactwhatappliesfrom2december2026aicon",
+     "category": "ai",
+     "type": "trend",
+     "region": "Europe",
+     "company": "EU AI Act",
+     "amount_usd_m": null,
+     "headline": "EU AI Act adds content marking and two new bans from 2 December",
+     "summary": "From 2 December 2026, the EU AI Act requires AI-content marking for older systems and adds two new prohibitions.",
+     "why_it_matters": "EU rules often set global vendor standards, affecting AI tools used in marketing, tenant screening and building surveillance.",
+     "source": "CASRAI",
+     "url": "https://casrai.org/news/eu-ai-act-2-december-2026-obligations-article-50",
+     "published": "2026-11-12",
+     "coverage": 4,
+     "also_covered_by": [
+      "PR Newswire",
+      "EU-Startups",
+      "World Triathlon"
+     ],
+     "image": "https://casrai.org/api/og?title=EU%20AI%20Act%3A%20what%20applies%20from%202%20December%202026%20(AI-content%20marking%20for%20older%20systems%2C%20two%20new%20bans)&eyebrow=Editorial&type=editorial"
+    },
+    {
+     "id": "newdemregulatorsplantotakeongeorgiapower",
+     "category": "sustainability",
+     "type": "trend",
+     "region": "North America",
+     "company": "Georgia Public Service Commission",
+     "amount_usd_m": null,
+     "headline": "New Georgia regulators plan to challenge data-centre gas boom",
+     "summary": "After voter anger over data centres and rising power bills, newly elected Democratic regulators aim to rein in Georgia Power's gas expansion.",
+     "why_it_matters": "Data-centre power demand is becoming a public cost issue that could shape utility tariffs for communities and malls.",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/politics/new-dem-regulators-georgia-power",
+     "published": "2026-11-11",
+     "coverage": 3,
+     "also_covered_by": [
+      "EnergyNow.com",
+      "AZoCleantech"
+     ],
+     "image": "https://img.canarymedia.com/content/uploads/Georgia-miderm-election-races-by-level_GettyImages-2299539594.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=7d5496218e9a1768c3f276e3be4615ef"
+    },
+    {
+     "id": "axoninvests12bintoskydioandbecomesitsusp",
+     "category": "robotics",
+     "type": "investment",
+     "region": "North America",
+     "company": "Axon / Skydio",
+     "amount_usd_m": 1200,
+     "headline": "Axon invests $1.2B in Skydio and becomes its US public-safety distributor",
+     "summary": "Axon invested $1.2 billion in drone maker Skydio and will distribute its drones to US agencies under its Drone as First Responder programme.",
+     "why_it_matters": "Drone-first emergency response may soon cover large communities, requiring rooftop docks and airspace coordination.",
+     "source": "The Robot Report",
+     "url": "https://www.therobotreport.com/axon-invests-1-2b-into-skydio-and-becomes-its-u-s-public-safety-distributor/",
+     "published": "2026-11-09",
+     "coverage": 10,
+     "also_covered_by": [
+      "TechTarget",
+      "Advanced Manufacturing",
+      "DroneDJ"
+     ],
+     "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/skydio-featured.jpg"
+    },
+    {
+     "id": "softbankbacksagilerobotsin500millionhuma",
+     "category": "robotics",
+     "type": "investment",
+     "region": "Global",
+     "company": "Agile Robots",
+     "amount_usd_m": 500,
+     "headline": "SoftBank backs Agile Robots in $500M humanoid push",
+     "summary": "SoftBank is backing Agile Robots in a $500 million push into humanoid robots.",
+     "why_it_matters": "Large humanoid funding speeds robots for cleaning, logistics and service in malls, hotels and sites.",
+     "source": "Bloomberg.com",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-12/softbank-backs-agile-robots-in-500-million-humanoid-push",
+     "published": "2026-11-12",
+     "coverage": 9,
+     "also_covered_by": [
+      "SiliconANGLE",
+      "Forbes",
+      "Wowtale"
+     ]
+    },
+    {
+     "id": "sixagibotg2robotscomplete1730tasksin24ho",
+     "category": "robotics",
+     "type": "deployment",
+     "region": "China",
+     "company": "AGIBOT",
+     "amount_usd_m": null,
+     "headline": "Six AGIBOT G2 robots complete 1,730 tasks in 24-hour Shanghai store trial",
+     "summary": "In a working convenience store, six AGIBOT humanoids handled customer service and retail tasks for 24 hours; four of six passed assessment.",
+     "why_it_matters": "Real store trials show what retail tenants could automate, and where humanoids still fail, before mall operators commit.",
+     "source": "The Robot Report",
+     "url": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/",
+     "published": "2026-11-12",
+     "coverage": 2,
+     "also_covered_by": [
+      "Unite.AI"
+     ],
+     "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/agilink-hero.jpg"
+    },
+    {
+     "id": "ringknownforitsdoorbellcameraslaunchesah",
+     "category": "robotics",
+     "type": "product",
+     "region": "North America",
+     "company": "Ring",
+     "amount_usd_m": null,
+     "headline": "Ring launches a home security drone and an enterprise security robot",
+     "summary": "Amazon's Ring launched a home security drone and an enterprise security patrol robot.",
+     "why_it_matters": "Consumer-grade security robots could supplement guards in communities, offices and car parks at lower cost.",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+     "published": "2026-11-10",
+     "coverage": 6,
+     "also_covered_by": [
+      "Facilities Dive",
+      "Beinsure",
+      "The American Bazaar"
+     ],
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Ring-drone.jpg?resize=1200,1200"
+    },
+    {
+     "id": "ziplineproposesupto130000dailydronedeliv",
+     "category": "robotics",
+     "type": "trend",
+     "region": "North America",
+     "company": "Zipline",
+     "amount_usd_m": null,
+     "headline": "Zipline proposes up to 130,000 daily drone deliveries in Arizona",
+     "summary": "Zipline proposed up to 130,000 drone deliveries a day in Arizona with 24-hour operations, as Walmart more than doubled its planned drone sites.",
+     "why_it_matters": "Drone delivery at this scale needs landing zones and hubs that community and mall designs must plan for.",
+     "source": "Dronelife",
+     "url": "https://dronelife.com/2026/11/12/zipline-arizona-drone-delivery-expansion/",
+     "published": "2026-11-09",
+     "coverage": 18,
+     "also_covered_by": [
+      "Tech In Africa",
+      "DirectorsTalk Interviews",
+      "fundsforNGOs News"
+     ],
+     "image": "https://dronelife.com/wp-content/uploads/2026/07/Zipline-4-scaled-e1784132173466.jpeg"
+    },
+    {
+     "id": "waymolaunchingfullyautonomousserviceinla",
+     "category": "mobility",
+     "type": "product",
+     "region": "North America",
+     "company": "Waymo",
+     "amount_usd_m": null,
+     "headline": "Waymo launches fully autonomous ride service in Las Vegas",
+     "summary": "Waymo is launching a fully autonomous ride-hailing service in Las Vegas, while Tesla expanded its robotaxi to San Antonio.",
+     "why_it_matters": "Robotaxi growth in hotel-heavy cities shows the pick-up zones and parking changes hospitality and retail assets will need.",
+     "source": "KSNV",
+     "url": "https://news3lv.com/news/local/gallery/waymo-fully-autonomous-service-las-vegas-nevada-self-driving-rider-only-trips-hyundai?photo=2",
+     "published": "2026-11-10",
+     "coverage": 4,
+     "also_covered_by": [
+      "LODGING Magazine",
+      "Hotel Online",
+      "Financial IT"
+     ],
+     "image": "https://news3lv.com/resources/media2/16x9/8256/1320/0x430/90/3a2e1e7c-65f7-44c7-96e7-5d5d34d7d5d2-GettyImages2256474992.jpg"
+    },
+    {
+     "id": "archeraviationandformula1partnershipcoul",
+     "category": "mobility",
+     "type": "deployment",
+     "region": "Global",
+     "company": "Archer Aviation",
+     "amount_usd_m": null,
+     "headline": "Archer and Formula 1 partner on air-taxi flights at races",
+     "summary": "Archer Aviation and Formula 1 formed a partnership that could bring electric air-taxi flights to races.",
+     "why_it_matters": "Event-linked air taxis point to vertiport demand near major venues such as Yas Island's race circuit.",
+     "source": "AeroTime",
+     "url": "https://www.aerotime.aero/articles/archer-aviation-formular-1-evtol-air-taxi-motor-sport",
+     "published": "2026-11-11",
+     "coverage": 5,
+     "also_covered_by": [
+      "MiGFlug",
+      "Avi-Go",
+      "autoevolution"
+     ],
+     "image": "https://www.aerotime.aero/images/2026/11/Archer-Aviation-F1.jpg"
+    },
+    {
+     "id": "proptechstartupiconis3dprintingacommerci",
+     "category": "construction",
+     "type": "trend",
+     "region": "North America",
+     "company": "Icon",
+     "amount_usd_m": null,
+     "headline": "Icon 3D-prints a commercial building in San Antonio",
+     "summary": "Construction tech firm Icon is 3D-printing a commercial building in San Antonio, extending the method beyond homes.",
+     "why_it_matters": "3D printing moving into commercial buildings could cut labour and time for low-rise retail and amenity structures.",
+     "source": "The Real Deal",
+     "url": "https://therealdeal.com/texas/2026/11/12/icons-biggest-3d-printed-building-yet-will-be-in-san-antonio/",
+     "published": "2026-11-12",
+     "coverage": 3,
+     "also_covered_by": [
+      "San Antonio Express-News",
+      "https://3dprinting.com/"
+     ],
+     "image": "https://static.therealdeal.com/wp-content/uploads/2026/11/Proptech-startup-Icon-is-3D-printing-a-commercial-building-in-San-Antonio.jpg"
+    },
+    {
+     "id": "supercellwoltandplangridfoundersbackstoa",
+     "category": "construction",
+     "type": "investment",
+     "region": "Europe",
+     "company": "Stoa",
+     "amount_usd_m": 3.9,
+     "headline": "Stoa raises $3.9M pre-seed to bring AI to construction sites",
+     "summary": "Stoa raised a $3.9 million pre-seed round, backed by founders of Supercell, Wolt and PlanGrid, for AI on construction sites.",
+     "why_it_matters": "Early site-AI tools could improve progress tracking and coordination on large residential construction programmes.",
+     "source": "Tech Funding News",
+     "url": "https://techfundingnews.com/stoa-3-5m-pre-seed-ai-construction-data-centres/",
+     "published": "2026-11-16",
+     "coverage": 2,
+     "also_covered_by": [
+      "Tech.eu"
+     ],
+     "image": "https://techfundingnews.com/wp-content/uploads/2026/11/Stoa-co-founders.png"
+    },
+    {
+     "id": "sapandvfcorporationtestoutaiandautomatio",
+     "category": "retail",
+     "type": "trend",
+     "region": "Global",
+     "company": "SAP / VF Corporation",
+     "amount_usd_m": null,
+     "headline": "SAP and VF Corporation test an AI-powered S.Fashion physical store",
+     "summary": "SAP and VF Corporation are testing a physical fashion store run on AI and automation technology.",
+     "why_it_matters": "AI-run stores change what tenants need from mall landlords, including data, connectivity and back-of-house automation.",
+     "source": "Retail Technology Innovation Hub",
+     "url": "https://retailtechinnovationhub.com/home/2026/11/16/sap-and-vf-corporation-test-out-ai-and-automation-technology-powered-sfashion-physical-store",
+     "published": "2026-11-11",
+     "coverage": 3,
+     "also_covered_by": [
+      "Chain Store Age",
+      "SAP News Center"
+     ],
+     "image": "https://storage.googleapis.com/rtih-storage/32130/VF-Corporation.jpeg"
+    },
+    {
+     "id": "palommasecures14mforlatinamericanrealest",
+     "category": "fintech",
+     "type": "investment",
+     "region": "North America",
+     "company": "Palomma",
+     "amount_usd_m": 14,
+     "headline": "Palomma raises $14M for AI-driven real estate fintech in Latin America",
+     "summary": "Palomma secured $14 million for its AI-driven fintech serving Latin American real estate.",
+     "why_it_matters": "AI-led rent and payment platforms point to ways to automate collections across large residential portfolios.",
+     "source": "PropTech Connect",
+     "url": "https://proptechconnect.com/palomma-secures-14m-for-latin-american-real-estate-with-ai-driven-fintech/",
+     "published": "2026-11-10",
+     "coverage": 9,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "Bioengineer.org",
+      "https://3dprinting.com/"
+     ],
+     "image": "https://proptechconnect.com/wp-content/uploads/2026/11/palomma.png"
+    },
+    {
+     "id": "opentechalliancecompletessamsystemsacqui",
+     "category": "proptech",
+     "type": "investment",
+     "region": "North America",
+     "company": "OpenTech Alliance",
+     "amount_usd_m": null,
+     "headline": "OpenTech Alliance completes acquisition of SAM Systems",
+     "summary": "OpenTech Alliance completed its acquisition of SAM Systems, consolidating proptech for property operators.",
+     "why_it_matters": "Proptech consolidation is reducing the number of vendors, affecting lock-in risk and integration choices for operators.",
+     "source": "PropTech Connect",
+     "url": "https://proptechconnect.com/opentech-alliance-completes-sam-systems-acquisition/",
+     "published": "2026-11-09",
+     "coverage": 4,
+     "also_covered_by": [
+      "Yahoo Finance",
+      "TradingView",
+      "markets.businessinsider.com"
+     ],
+     "image": "https://proptechconnect.com/wp-content/uploads/2026/11/opentech.png"
+    },
+    {
+     "id": "californiateachersurge3yearpauseonaiusei",
+     "category": "work_edu",
+     "type": "trend",
+     "region": "North America",
+     "company": "California teachers",
+     "amount_usd_m": null,
+     "headline": "California teachers urge three-year pause on AI in K-8 schools",
+     "summary": "California teachers called for a three-year pause on AI use in K-8 classrooms, following parent protests over Google's school AI policy.",
+     "why_it_matters": "School AI backlash means operators of schools need clear, parent-approved AI policies before rolling out classroom tools.",
+     "source": "Sacramento Bee",
+     "url": "https://www.sacbee.com/news/local/education/article318037321.html",
+     "published": "2026-11-12",
+     "coverage": 3,
+     "also_covered_by": [
+      "The Desert Sun",
+      "13WMAZ"
+     ]
+    }
+   ],
+   "viral": [
+    {
+     "platform": "Trade and tech press",
+     "date": "2026-11-10",
+     "title": "BYD introduces world's first integrated Solar, Energy Storage, FLASH Charging and Robotic Charging System in the Abu Dhabi desert",
+     "category": "mobility",
+     "views_reported": "Not verified",
+     "views_source": "No dated reach figure found",
+     "what_shows": "One Abu Dhabi desert site combining rooftop solar, on-site batteries, megawatt FLASH chargers and a robot plug-in arm. Self-parking software drives the car into the bay while the driver waits in a lounge.",
+     "what_behind": "BYD, presented by Stella Li. Press saw 10–70% charge in 5 min 17 s. The robot arm is a prototype with no launch date, the off-grid claim is unclear, fast charging needs 1,000-volt BYD cars, and sand may raise maintenance costs.",
+     "checks": {
+      "available": "no",
+      "corroborated": "unknown",
+      "deployed": "no",
+      "scaled": "no",
+      "gcc": "yes"
+     },
+     "verdict": "watch",
+     "fit": "Medium",
+     "aldar_fit_area": "EV charging in mall, office and community car parks; hotel forecourts; battery buffering to reduce grid connection size",
+     "action": "Watch",
+     "leadership_line": "It's an impressive demo on our doorstep, but the robot arm is still a prototype; the useful idea is solar plus batteries to charge cars without overloading the grid.",
+     "assessed_from": "BYD press release plus independent trade press coverage",
+     "video_url": "",
+     "corroboration": [
+      {
+       "label": "BYD press release, 10 Nov",
+       "url": "https://media.byd.com/byd-introduces-worlds-first-integrated-solar-energy-storage-flash-charging-and-robotic-charging-system-in-the-abu-dhabi-desert/?lang=eng"
+      },
+      {
+       "label": "New Atlas, 13 Nov",
+       "url": "https://newatlas.com/automotive/byd-solar-robot-flash-charging-station-abu-dhabi/"
+      },
+      {
+       "label": "Electrive, 10 Nov",
+       "url": "https://www.electrive.com/2026/11/10/byd-combines-solar-arrays-energy-storage-and-megawatt-charging/"
+      },
+      {
+       "label": "The Driven, 14 Nov",
+       "url": "https://thedriven.io/2026/11/14/byd-unveils-solar-powered-ev-charging-station-with-battery-storage-and-robotic-plug-in/"
+      }
+     ]
+    },
+    {
+     "platform": "Press and Google blogs",
+     "date": "2026-11-12",
+     "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows",
+     "category": "ai",
+     "views_reported": "Not verified",
+     "views_source": "No dated reach figure found",
+     "what_shows": "A faster, lower-cost Google AI model for coding, document work and multi-step agents, rolling out worldwide via Gemini API, AI Studio, Gemini for business, the Gemini app and Search. Generally available on Google Cloud.",
+     "what_behind": "Google claims 2.5x faster task completion than Gemini 3.8 Flash. Artificial Analysis scores it up to 54. Priced $1.50/$7.50 per million input/output tokens; VentureBeat calls it pricier, and Chinese open models cost far less.",
+     "checks": {
+      "available": "yes",
+      "corroborated": "yes",
+      "deployed": "unknown",
+      "scaled": "unknown",
+      "gcc": "unknown"
+     },
+     "verdict": "real",
+     "fit": "Medium",
+     "aldar_fit_area": "Lease and contract handling; tenant and customer service agents; in-house software development",
+     "action": "Act",
+     "leadership_line": "It's a real, available upgrade, not a breakthrough; we'll judge it on cost and data residency like any other model.",
+     "assessed_from": "Google announcement plus independent benchmark and press",
+     "video_url": "",
+     "corroboration": [
+      {
+       "label": "Google blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      },
+      {
+       "label": "VentureBeat",
+       "url": "https://venturebeat.com/technology/google-launches-gemini-4-hydrogen-a-faster-smarter-pricier-flash-successor"
+      },
+      {
+       "label": "Artificial Analysis",
+       "url": "https://artificialanalysis.ai/models/releases/gemini-4-hydrogen"
+      },
+      {
+       "label": "DataCamp",
+       "url": "https://www.datacamp.com/blog/gemini-4-hydrogen"
+      }
+     ]
+    },
+    {
+     "platform": "Press and YouTube",
+     "date": "2026-11-13",
+     "title": "Apple HomeView smart-home display goes on sale",
+     "category": "proptech",
+     "views_reported": "Not verified",
+     "views_source": "No dated reach figure found",
+     "what_shows": "A $299 smart-home hub with a 7-inch screen and Siri AI, tabletop or wall-mounted, on sale in the US, UK, Canada, Australia, New Zealand, Singapore and India.",
+     "what_behind": "A shipping, independently reviewed Apple product. Not sold in the UAE: no UAE store page as of 15 Nov and no announced UAE dates. Claims of UAE pre-orders conflict and are treated as unreliable; Arabic support unknown.",
+     "checks": {
+      "available": "no",
+      "corroborated": "yes",
+      "deployed": "no",
+      "scaled": "unknown",
+      "gcc": "no"
+     },
+     "verdict": "watch",
+     "fit": "Medium",
+     "aldar_fit_area": "Matter-compatible smart-home specification for residential handovers; resident apps",
+     "action": "Watch",
+     "leadership_line": "It isn't on sale in the UAE yet; what matters is that the homes we hand over work with whichever hub residents choose.",
+     "assessed_from": "Independent reviews and availability reporting",
+     "video_url": "",
+     "corroboration": [
+      {
+       "label": "MacRumors review, 12 Nov",
+       "url": "https://www.macrumors.com/2026/11/12/apple-homeview-review/"
+      },
+      {
+       "label": "MacRumors, 13 Nov",
+       "url": "https://macrumors.com/2026/11/13/apple-says-homeview-sets-new-record"
+      },
+      {
+       "label": "Apple Scoop availability",
+       "url": "https://applescoop.org/story/apple-homeview-countries-availability-uk-eu-canada-india-2026"
+      },
+      {
+       "label": "Gulf News",
+       "url": "https://gulfnews.com/technology/consumer-electronics/apple-unveils-homeview-new-apple-tv-4k-homepod-mini-2-1.500709734"
+      }
+     ]
+    }
+   ],
+   "challengers": [
+    {
+     "name": "Shackleton AI",
+     "category": "construction",
+     "what": "New York startup; $5M seed led by Battery Ventures for one AI system running development and construction admin from site selection to handover.",
+     "scores": {
+      "funding": 2,
+      "customers": 2,
+      "scale": 2,
+      "partners": 3,
+      "gcc": 0
+     },
+     "why": "Claims $1B+ project value across 15+ US states; benchmark for automating project admin. No GCC route.",
+     "source": {
+      "label": "FinSMEs",
+      "url": "https://www.finsmes.com/2026/11/shackleton-ai-raises-5m-in-seed-funding.html"
+     },
+     "total": 9,
+     "verdict": "watch"
+    },
+    {
+     "name": "Mach9",
+     "category": "ai",
+     "what": "US company; $34M Series A co-led by First Round and Bessemer for AI CAD turning survey data into engineering drawings.",
+     "scores": {
+      "funding": 3,
+      "customers": 0,
+      "scale": 0,
+      "partners": 3,
+      "gcc": 0
+     },
+     "why": "Could shorten survey-to-design on infrastructure and master plans. 10x claim is the company's own; no customers named.",
+     "source": {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/10/21/mach9-raises-34m-after-pivoting-to-ai-cad-software/"
+     },
+     "total": 6,
+     "verdict": "ignore"
+    },
+    {
+     "name": "Cortas",
+     "category": "proptech",
+     "what": "Copenhagen tech-first property manager; about €1.47M pre-seed led by PSV Tech with EIFO, using AI for operations and tenant services.",
+     "scores": {
+      "funding": 1,
+      "customers": 0,
+      "scale": 0,
+      "partners": 2,
+      "gcc": 0
+     },
+     "why": "Tests whether tech-first managers beat traditional ones on cost; lessons for asset management. Very early, no named customers.",
+     "source": {
+      "label": "ArcticStartup",
+      "url": "https://arcticstartup.com/cortas-raises-e1-47-million-pre-seed/"
+     },
+     "total": 3,
+     "verdict": "ignore"
+    },
+    {
+     "name": "Vensum Power",
+     "category": "sustainability",
+     "what": "Finnish startup; raised €9M for power-conversion tech cutting losses in EV charging, storage and DC microgrids. Mass production planned 2027.",
+     "scores": {
+      "funding": 2,
+      "customers": 0,
+      "scale": 0,
+      "partners": 0,
+      "gcc": 0
+     },
+     "why": "Lower charger and storage losses cut energy costs at car parks and communities. Investors not in source.",
+     "source": {
+      "label": "Tech.eu",
+      "url": "https://tech.eu/2026/11/06/vensum-power-raises-eur9m-to-cut-power-losses-in-ai-data-centres-ev-charging-and-energy-storage/"
+     },
+     "total": 2,
+     "verdict": "ignore"
+    }
+   ],
+   "matrix": [
+    {
+     "category": "proptech",
+     "readiness": 60,
+     "relevance": 95,
+     "hype": 45,
+     "substance": 60,
+     "reason": "Products shipping, but startup rounds are small."
+    },
+    {
+     "category": "ai",
+     "readiness": 75,
+     "relevance": 85,
+     "hype": 95,
+     "substance": 70,
+     "reason": "Available benchmarked models; valuations run ahead of results."
+    },
+    {
+     "category": "sustainability",
+     "readiness": 70,
+     "relevance": 85,
+     "hype": 50,
+     "substance": 70,
+     "reason": "Utility-scale solar plus storage operating; lab breakthroughs years away."
+    },
+    {
+     "category": "construction",
+     "readiness": 45,
+     "relevance": 90,
+     "hype": 55,
+     "substance": 50,
+     "reason": "Software in real use; robotics and printing mostly one-offs."
+    },
+    {
+     "category": "mobility",
+     "readiness": 55,
+     "relevance": 70,
+     "hype": 75,
+     "substance": 55,
+     "reason": "Robotaxis live; robotic charging and air taxis still promises."
+    },
+    {
+     "category": "robotics",
+     "readiness": 25,
+     "relevance": 55,
+     "hype": 90,
+     "substance": 35,
+     "reason": "Humanoid demos far outpace paid deployments."
+    },
+    {
+     "category": "retail",
+     "readiness": 50,
+     "relevance": 80,
+     "hype": 50,
+     "substance": 45,
+     "reason": "Mostly store pilots; rough score, little research."
+    },
+    {
+     "category": "fintech",
+     "readiness": 55,
+     "relevance": 80,
+     "hype": 45,
+     "substance": 60,
+     "reason": "Dubai tokenisation pilot in second phase with live resale."
+    },
+    {
+     "category": "frontier",
+     "readiness": 10,
+     "relevance": 25,
+     "hype": 60,
+     "substance": 25,
+     "reason": "Lab-stage results only; rough score."
+    },
+    {
+     "category": "work_edu",
+     "readiness": 50,
+     "relevance": 60,
+     "hype": 60,
+     "substance": 40,
+     "reason": "Rules and pushback, not proven classroom results."
+    }
+   ],
+   "research_meta": {
+    "searches": 18,
+    "sources": 154
+   },
+   "verticals": {
+    "development": {
+     "label": "Development",
+     "relevant_stories": 250,
+     "signals": {
+      "volume": {
+       "proptech": 68,
+       "ai": 47,
+       "sustainability": 17,
+       "construction": 67,
+       "mobility": 5,
+       "robotics": 9,
+       "retail": 13,
+       "fintech": 7,
+       "frontier": 10,
+       "work_edu": 7
+      },
+      "deals": {
+       "proptech": 3,
+       "ai": 11,
+       "sustainability": 0,
+       "construction": 2,
+       "mobility": 1,
+       "robotics": 0,
+       "retail": 1,
+       "fintech": 0,
+       "frontier": 0,
+       "work_edu": 0
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 68,
+       "deals": 3,
+       "avg_prev": 71.0,
+       "change_pct": -4
+      },
+      {
+       "category": "ai",
+       "volume": 47,
+       "deals": 11,
+       "avg_prev": 55.0,
+       "change_pct": -15
+      },
+      {
+       "category": "sustainability",
+       "volume": 17,
+       "deals": 0,
+       "avg_prev": 14.5,
+       "change_pct": 17
+      },
+      {
+       "category": "construction",
+       "volume": 67,
+       "deals": 2,
+       "avg_prev": 64.0,
+       "change_pct": 5
+      },
+      {
+       "category": "mobility",
+       "volume": 5,
+       "deals": 1,
+       "avg_prev": 8.0,
+       "change_pct": -38
+      },
+      {
+       "category": "robotics",
+       "volume": 9,
+       "deals": 0,
+       "avg_prev": 12.0,
+       "change_pct": -25
+      },
+      {
+       "category": "retail",
+       "volume": 13,
+       "deals": 1,
+       "avg_prev": 8.5,
+       "change_pct": 53
+      },
+      {
+       "category": "fintech",
+       "volume": 7,
+       "deals": 0,
+       "avg_prev": 4.5,
+       "change_pct": 56
+      },
+      {
+       "category": "frontier",
+       "volume": 10,
+       "deals": 0,
+       "avg_prev": 7.5,
+       "change_pct": 33
+      },
+      {
+       "category": "work_edu",
+       "volume": 7,
+       "deals": 0,
+       "avg_prev": 8.0,
+       "change_pct": -12
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "Abu Dhabi property deals reach Dh171bn as global investors gather at IREIS",
+     "takeaways": [
+      "Capital keeps flowing into Gulf real estate. Abu Dhabi transactions hit Dh171bn, Blackstone opened a DIFC wealth office and Dubai mortgages topped AED 150bn, extending the institutional-capital theme from W45 and W46.",
+      "Construction AI is moving from design tools onto the site. Stoa's AI for construction sites, Trimble's drone data platform, Autodesk Tandem's digital-twin lessons and Icon's 3D-printed commercial building build on the BIM-AI stories of earlier weeks.",
+      "Gulf AI infrastructure money and smart-building benchmarks are both advancing. HUMAIN's $666.7M financing follows last week's ADNOC/G42-OpenAI deal, while Al Shera'a and Aldar HQ set the bar for smart, circular buildings."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Institutional capital entering Gulf development",
+       "status": "rising",
+       "evidence": "Abu Dhabi deals reach Dh171bn at IREIS; Blackstone opens in DIFC; Dubai mortgages top AED 150bn; fintech story volume up 56%."
+      },
+      {
+       "trend": "AI embedded in BIM, design and delivery workflows",
+       "status": "steady",
+       "evidence": "Stoa's $3.9M round, Trimble's Connect and WorksManager updates and Autodesk Tandem digital-twin lessons extend AI into site delivery."
+      },
+      {
+       "trend": "Sovereign and Arabic-language AI in the Gulf",
+       "status": "steady",
+       "evidence": "HUMAIN and Infra agree $666.7M for Saudi AI infrastructure, following last week's ADNOC/G42-OpenAI deal; AI story volume down 15%."
+      },
+      {
+       "trend": "Construction robotics and offsite building",
+       "status": "steady",
+       "evidence": "Icon 3D-prints a commercial building in San Antonio; SoftBank backs Agile Robots' $500M humanoid push."
+      },
+      {
+       "trend": "Rail and autonomous mobility reshaping UAE masterplans",
+       "status": "cooling",
+       "evidence": "No major UAE mobility news this week; mobility story volume down 38% against the earlier average."
+      }
+     ],
+     "posts": [
+      {
+       "id": "globalinvestorsconvergeonireis2026asabud",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "IREIS 2026",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi property transactions surge to Dh171bn as global investors attend IREIS",
+       "summary": "Global investors are gathering at IREIS 2026 as Abu Dhabi property transactions reach Dh171 billion, a sign of strong international interest in the emirate's real estate.",
+       "why_it_matters": "Strong deal flow supports Aldar's off-plan launch pipeline and its pitch to overseas buyers and co-investment partners.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/global-investors-converge-on-ireis-2026-as-abu-dhabi-property-transactions-surge-to-dh171-billion-1.500744323",
+       "published": "2026-11-10",
+       "coverage": 3,
+       "also_covered_by": [
+        "Khaleej Times",
+        "Big News Network.com"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Flax9ctyq%2FWhatsApp-Image-2026-11-11-at-10.55.19.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "blackstoneopensprivatewealthofficeindifc",
+       "category": "fintech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Blackstone",
+       "amount_usd_m": null,
+       "headline": "Blackstone opens a private wealth office in Dubai's DIFC",
+       "summary": "Blackstone has opened a private wealth office in the DIFC, deepening its presence among Gulf high-net-worth investors.",
+       "why_it_matters": "More global managers chasing Gulf wealth means more competition for capital, and new partners for Aldar's development platforms.",
+       "source": "PropTech Connect",
+       "url": "https://proptechconnect.com/blackstone-opens-private-wealth-office-in-difc/",
+       "published": "2026-11-10",
+       "coverage": 9,
+       "also_covered_by": [
+        "Mexico Business News",
+        "Batteries News",
+        "Cebu Daily News"
+       ],
+       "image": "https://proptechconnect.com/wp-content/uploads/2026/11/Blackstone.png"
+      },
+      {
+       "id": "dubaismortgagemarkettopsaed150blnasprope",
+       "category": "fintech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Dubai mortgage market",
+       "amount_usd_m": null,
+       "headline": "Dubai's mortgage market tops AED 150bn as property market dynamics shift",
+       "summary": "Dubai mortgage lending has passed AED 150 billion as the property market shifts, pointing to more end-user and financed buying.",
+       "why_it_matters": "A shift towards mortgage-backed buyers affects off-plan payment plans, bank partnerships and how handover financing is structured.",
+       "source": "Zawya",
+       "url": "https://www.zawya.com/en/press-release/companies-news/dubais-mortgage-market-tops-aed-150bln-as-property-market-dynamics-shift-2205881",
+       "published": "2026-11-11",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.zawya.com/prod/images/gm_preview/a5b0b196c857-michael-hunter-ceo-co-founder-of-holo60.png"
+      },
+      {
+       "id": "humaininfraagree6667mfinancingforsaudiai",
+       "category": "ai",
+       "type": "investment",
+       "region": "GCC",
+       "company": "HUMAIN",
+       "amount_usd_m": 666.7,
+       "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+       "summary": "Saudi AI company HUMAIN and Infra agreed $666.7M in financing to build AI infrastructure in the kingdom.",
+       "why_it_matters": "Gulf AI build-out raises demand for data-centre land and power, and brings regional AI capacity that Aldar's teams could use.",
+       "source": "Forbes Middle East",
+       "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+       "published": "2026-11-09",
+       "coverage": 9,
+       "also_covered_by": [
+        "ASHARQ AL-AWSAT English",
+        "Arabian Business",
+        "TechAfrica News"
+       ],
+       "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+      },
+      {
+       "id": "alsheraabecomesworldsfirstbuildingtoachi",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Al Shera'a",
+       "amount_usd_m": null,
+       "headline": "Al Shera'a is the first building worldwide to earn a SPIRE DIAMOND smart rating",
+       "summary": "Al Shera'a in Dubai is the first building in the world to achieve SPIRE DIAMOND certification for smart buildings, according to WAM.",
+       "why_it_matters": "A local smart-building benchmark now exists; Aldar could target such ratings to set its communities and offices apart.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c37a8qz-shera%25E2%2580%2599a-becomes-world%25E2%2580%2599s-first-building-achieve",
+       "published": "2026-11-10",
+       "coverage": 7,
+       "also_covered_by": [
+        "semivision",
+        "PR Newswire",
+        "Head Topics"
+       ]
+      },
+      {
+       "id": "aldarheadquartersabudhabiscircularmarvel",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Aldar",
+       "amount_usd_m": null,
+       "headline": "Aldar Headquarters highlighted as a circular, sustainable landmark in Abu Dhabi",
+       "summary": "Gulf News profiles Aldar Headquarters as a circular-design landmark redefining Abu Dhabi's skyline and sustainability standards.",
+       "why_it_matters": "It gives Aldar a showcase for circular design principles that could be carried into its masterplanned community specifications.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/aldar-headquarters-abu-dhabis-circular-marvel-redefines-skyline-and-sustainability-1.500746376",
+       "published": "2026-11-09",
+       "coverage": 2,
+       "also_covered_by": [
+        "Engineering News-Record"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2Fimport%2F2022%2F09%2F07%2FStock---Aldar_1831874676e_large.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "saudiarabiasconstructionboomministryissu",
+       "category": "construction",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Saudi Ministry of Municipalities and Housing",
+       "amount_usd_m": null,
+       "headline": "Saudi Arabia issues 80,775 construction permits in nine months",
+       "summary": "Saudi Arabia's ministry issued 80,775 building permits in nine months, a sign of a strong construction boom in the kingdom.",
+       "why_it_matters": "Saudi demand competes for contractors, materials and talent, which could add cost and schedule pressure on UAE delivery.",
+       "source": "ARYnews.tv",
+       "url": "https://arynews.tv/saudi-arabias-construction-boom-ministry-issues-80775-permits-in-nine-months",
+       "published": "2026-11-13",
+       "coverage": 2,
+       "also_covered_by": [
+        "وزارة الصحة السعودية"
+       ],
+       "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Saudi-Municipalities-Ministry.jpg"
+      },
+      {
+       "id": "supercellwoltandplangridfoundersbackstoa",
+       "category": "construction",
+       "type": "investment",
+       "region": "Europe",
+       "company": "Stoa",
+       "amount_usd_m": 3.9,
+       "headline": "Stoa raises $3.9M pre-seed to bring AI to construction sites",
+       "summary": "Stoa raised a $3.9M pre-seed round backed by the founders of Supercell, Wolt and PlanGrid to apply AI to construction site operations.",
+       "why_it_matters": "An early-stage AI site tool worth tracking for pilots with Aldar's contractors on progress tracking and coordination.",
+       "source": "Tech Funding News",
+       "url": "https://techfundingnews.com/stoa-3-5m-pre-seed-ai-construction-data-centres/",
+       "published": "2026-11-16",
+       "coverage": 2,
+       "also_covered_by": [
+        "Tech.eu"
+       ],
+       "image": "https://techfundingnews.com/wp-content/uploads/2026/11/Stoa-co-founders.png"
+      },
+      {
+       "id": "trimbleshowsnewconnectprojectreviewabili",
+       "category": "construction",
+       "type": "product",
+       "region": "Global",
+       "company": "Trimble",
+       "amount_usd_m": null,
+       "headline": "Trimble adds Connect project review features and launches WorksManager drone data platform",
+       "summary": "Trimble showed new project review features in Trimble Connect and launched WorksManager, a platform for managing drone survey data on construction projects.",
+       "why_it_matters": "Drone data and model review can speed earthworks and infrastructure checks across Aldar's large masterplan sites.",
+       "source": "Engineering News-Record",
+       "url": "https://www.enr.com/articles/64256-trimble-shows-new-connect-project-review-abilities-debuts",
+       "published": "2026-11-10",
+       "coverage": 5,
+       "also_covered_by": [
+        "PR Newswire",
+        "Yahoo Finance",
+        "Bioengineer.org"
+       ],
+       "image": "https://www.enr.com/ext/resources/2026/11/10/Trimble-WorksManager-Drone-screengrab-2-900.jpg?height=635&t=1794321199&width=1200"
+      },
+      {
+       "id": "autodesktandemwhatearlydigitaltwindeploy",
+       "category": "proptech",
+       "type": "trend",
+       "region": "North America",
+       "company": "Autodesk",
+       "amount_usd_m": null,
+       "headline": "Autodesk shares lessons from early Tandem digital-twin deployments",
+       "summary": "Autodesk reports what early Tandem digital-twin deployments showed about where twins create real value through design, handover and operations.",
+       "why_it_matters": "These lessons can guide Aldar's handover data requirements so that digital twins serve asset management after delivery.",
+       "source": "Autodesk",
+       "url": "https://www.autodesk.com/autodesk-university/ja/class/Autodesk-Tandem-What-Early-Digital-Twin-Deployments-Taught-Us-About-Real-Value-2026",
+       "published": "2026-11-11",
+       "coverage": 6,
+       "also_covered_by": [
+        "Petri IT Knowledgebase",
+        "The Fast Mode",
+        "BBC"
+       ]
+      },
+      {
+       "id": "proptechstartupiconis3dprintingacommerci",
+       "category": "construction",
+       "type": "deployment",
+       "region": "North America",
+       "company": "Icon",
+       "amount_usd_m": null,
+       "headline": "Icon is 3D-printing a commercial building in San Antonio",
+       "summary": "Construction tech firm Icon is applying its 3D-printing method to a commercial building in San Antonio, moving beyond homes.",
+       "why_it_matters": "3D printing at commercial scale could suit Aldar's community amenities and boundary structures if costs and approvals prove out.",
+       "source": "The Real Deal",
+       "url": "https://therealdeal.com/texas/2026/11/12/icons-biggest-3d-printed-building-yet-will-be-in-san-antonio/",
+       "published": "2026-11-12",
+       "coverage": 3,
+       "also_covered_by": [
+        "San Antonio Express-News",
+        "https://3dprinting.com/"
+       ],
+       "image": "https://static.therealdeal.com/wp-content/uploads/2026/11/Proptech-startup-Icon-is-3D-printing-a-commercial-building-in-San-Antonio.jpg"
+      },
+      {
+       "id": "howrealtime3dischangingthewaywebuyhomes",
+       "category": "proptech",
+       "type": "trend",
+       "region": "Global",
+       "company": "Real-time 3D home sales",
+       "amount_usd_m": null,
+       "headline": "Real-time 3D is changing how buyers shop for homes",
+       "summary": "Real-time 3D visualisation is increasingly used to let buyers explore and configure homes before they are built.",
+       "why_it_matters": "This supports last week's virtual-tour signal: immersive tools can lift off-plan conversion and help sell to overseas buyers.",
+       "source": "The Ritz Herald",
+       "url": "https://ritzherald.com/how-real-time-3d-is-changing-the-way-we-buy-homes/",
+       "published": "2026-11-10",
+       "coverage": 5,
+       "also_covered_by": [
+        "Autodesk",
+        "For Construction Pros",
+        "Gulf Times"
+       ]
+      },
+      {
+       "id": "softbankbacksagilerobotsin500millionhuma",
+       "category": "robotics",
+       "type": "investment",
+       "region": "Global",
+       "company": "Agile Robots",
+       "amount_usd_m": 500,
+       "headline": "SoftBank backs Agile Robots in a $500M humanoid robot push",
+       "summary": "SoftBank is backing Agile Robots in a $500 million push into humanoid robots.",
+       "why_it_matters": "Large capital in humanoids could speed robots for repetitive site and facility tasks; a medium-term watch item for delivery.",
+       "source": "Bloomberg.com",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-12/softbank-backs-agile-robots-in-500-million-humanoid-push",
+       "published": "2026-11-12",
+       "coverage": 9,
+       "also_covered_by": [
+        "SiliconANGLE",
+        "Forbes",
+        "Wowtale"
+       ]
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Web Summit Lisbon (news video coverage)",
+       "date": "9–13 Nov 2026",
+       "title": "Humanoid robots on stage at Web Summit Lisbon",
+       "category": "robotics",
+       "views_reported": "Not verified",
+       "views_source": "About 70,000 attendees counted at the event (Africanews, UNN), not views of the demo clips",
+       "what_shows": "Nine AgiBot humanoids danced in sync at the MEO Arena. Robots were listed as official speakers for the first time (AgiBot A3, PrimeBOT Q1, Galbot G1, ET1). Galbot showed a two-armed wheeled robot for shops, pharmacies and factories.",
+       "what_behind": "A stage show by Chinese robot makers. IDC says AgiBot shipped over 8,600 humanoids in H1 2026. The same week, Tesla's Optimus was remote-controlled at an Austin conference, and OpenAI reportedly broke up its robotics team.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "no",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "hype",
+       "fit": "Low",
+       "aldar_fit_area": "Sales galleries and launch events; later possibly site logistics",
+       "action": "Watch",
+       "leadership_line": "It's an impressive stage demo, but nobody has shown a humanoid doing productive work on a building site yet, so we're watching rather than piloting.",
+       "assessed_from": "News coverage of the event; no customer or deployment data",
+       "video_url": "https://www.euronews.com/video/2026/11/13/portugal-humanoid-robots-take-centre-stage-at-web-summit-2026",
+       "corroboration": [
+        {
+         "label": "Africanews, 13 Nov",
+         "url": "https://www.africanews.com/2026/11/13/portugal-humanoid-robots-take-centre-stage-at-web-summit-2026/"
+        },
+        {
+         "label": "Forbes, 10 Nov",
+         "url": "https://www.forbes.com/sites/johnkoetsier/2026/11/10/robot-trash-talk-at-web-summit-as-agibot-disses-tesla-figure-unitree/"
+        },
+        {
+         "label": "UNN, 9 Nov",
+         "url": "https://unn.ua/en/news/web-summit-2026-kicks-off-in-lisbon-the-era-of-physical-ai-and-robot-speakers"
+        },
+        {
+         "label": "Interesting Engineering, Optimus remote-controlled",
+         "url": "https://interestingengineering.com/ai-robotics/what-could-teslas-optimus-humanoid-robot-actually-do-in-2027"
+        }
+       ]
+      },
+      {
+       "platform": "OpenAI announcements",
+       "date": "10 and 13 Nov 2026",
+       "title": "OpenAI business profiles and ChatGPT Wallet",
+       "category": "retail",
+       "views_reported": "Not verified",
+       "views_source": "OpenAI's 1.2 billion weekly users figure measures the platform, not this announcement",
+       "what_shows": "Businesses can claim verified ChatGPT profiles with product listings, prices and analytics (beta). Eligible US businesses can publish Business Agents. ChatGPT Wallet lets the AI pay without seeing card details, with biometric checks; Amex, Mastercard and Visa partner.",
+       "what_behind": "Company announcements only. Main features are US-only; Wallet starts with US Pro users. Pre-approved purchases within limits is a promise, not a feature. No independent performance data and no named customers.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "no",
+        "deployed": "no",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "watch",
+       "fit": "Medium",
+       "aldar_fit_area": "Off-plan sales marketing, project discovery, digital and CRM team",
+       "action": "Watch",
+       "leadership_line": "Buyers will increasingly shortlist homes through AI assistants, so we're making sure our project data is ready for when this launches in the UAE.",
+       "assessed_from": "OpenAI's posts as summarised by an aggregator; partly available (beta, US-only)",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "OpenAI news",
+         "url": "https://openai.com/news/"
+        },
+        {
+         "label": "Aggregator summary",
+         "url": "https://www.donvitocodes.com/ai-news"
+        },
+        {
+         "label": "note.com top AI stories, 14 Nov",
+         "url": "https://note.com/hirokimiyano/n/nfbe1c6a4d41a?hl=en"
+        }
+       ]
+      },
+      {
+       "platform": "Google announcements",
+       "date": "10 and 12 Nov 2026",
+       "title": "Google Gemini 4 Carbon and Hydrogen models",
+       "category": "ai",
+       "views_reported": "Not verified",
+       "views_source": "No reach data found",
+       "what_shows": "Carbon is available to paying developers at $2/$10 per million input/output tokens, rising to $4/$20 after 30 Nov. Hydrogen is cheaper at $1.50/$7.50, rolling out in Gemini app and Search; GitHub added it to Copilot.",
+       "what_behind": "Benchmark scores are Google's own. Togal, a takeoff software vendor, found top general models scored only 2–34% on quantity takeoffs from drawings (6 Oct, via DeadFront).",
+       "checks": {
+        "available": "yes",
+        "corroborated": "no",
+        "deployed": "unknown",
+        "scaled": "unknown",
+        "gcc": "unknown"
+       },
+       "verdict": "real",
+       "fit": "Medium",
+       "aldar_fit_area": "Design and tender document review, internal knowledge work; not unchecked quantity takeoffs",
+       "action": "Watch",
+       "leadership_line": "These models keep getting cheaper and better, but tests show they still can't read construction drawings reliably on their own.",
+       "assessed_from": "Google's claims via aggregator; vendor newsletter for construction test",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Aggregator summary",
+         "url": "https://www.donvitocodes.com/ai-news"
+        },
+        {
+         "label": "DeadFront construction AI roundup",
+         "url": "https://www.deadfront.ai/blog/november-2026-ai-construction-roundup"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Sublime Systems",
+       "category": "sustainability",
+       "what": "Lower-carbon cement; Meta signed a multi-year deal for at least 180,000 tons on 12 Nov.",
+       "scores": {
+        "funding": 0,
+        "customers": 4,
+        "scale": 2,
+        "partners": 3,
+        "gcc": 0
+       },
+       "why": "Low-carbon concrete holds most masterplan embodied carbon; big-buyer volume commitments model how we could buy. Funding not verified.",
+       "source": {
+        "label": "Aggregator (Meta figures)",
+        "url": "https://www.donvitocodes.com/ai-news"
+       },
+       "total": 9,
+       "verdict": "watch"
+      },
+      {
+       "name": "PataBid",
+       "category": "construction",
+       "what": "AI estimating for MEP work; raised $2M pre-seed led by Graphite Ventures. Newton estimator in beta, full launch 2027.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 2,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "A way to check contractor MEP bids during design and procurement. Scale figures are company claims.",
+       "source": {
+        "label": "DeadFront construction AI roundup",
+        "url": "https://www.deadfront.ai/blog/november-2026-ai-construction-roundup"
+       },
+       "total": 4,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Vessla",
+       "category": "proptech",
+       "what": "Stockholm startup building AI agents that run property operations on existing software; $3.3M pre-seed led by Seedcamp.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Could help handover and early community management without replacing our systems.",
+       "source": {
+        "label": "PropTech Buzz",
+        "url": "https://www.proptechbuzz.com/news"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "construction",
+       "readiness": 50,
+       "relevance": 90,
+       "hype": 60,
+       "substance": 60,
+       "reason": "Paid autonomous digging, factory-built homes, drawing review available"
+      },
+      {
+       "category": "sustainability",
+       "readiness": 55,
+       "relevance": 80,
+       "hype": 40,
+       "substance": 65,
+       "reason": "Real low-carbon cement and steel purchase deals"
+      },
+      {
+       "category": "ai",
+       "readiness": 75,
+       "relevance": 75,
+       "hype": 95,
+       "substance": 65,
+       "reason": "Frequent launches, self-reported scores, weak at drawings"
+      },
+      {
+       "category": "proptech",
+       "readiness": 55,
+       "relevance": 70,
+       "hype": 55,
+       "substance": 45,
+       "reason": "Many AI operations seed rounds; little scale; Silkhaus shutting"
+      },
+      {
+       "category": "retail",
+       "readiness": 50,
+       "relevance": 70,
+       "hype": 70,
+       "substance": 40,
+       "reason": "ChatGPT buying real but beta and US-only"
+      },
+      {
+       "category": "fintech",
+       "readiness": 60,
+       "relevance": 60,
+       "hype": 45,
+       "substance": 50,
+       "reason": "Mortgage-agent funding, agent wallets; little GCC-specific; low confidence"
+      },
+      {
+       "category": "mobility",
+       "readiness": 40,
+       "relevance": 55,
+       "hype": 45,
+       "substance": 35,
+       "reason": "Little news; Abu Dhabi Nabd 3D platform; low confidence"
+      },
+      {
+       "category": "work_edu",
+       "readiness": 55,
+       "relevance": 50,
+       "hype": 50,
+       "substance": 40,
+       "reason": "Mostly surveys and certifications; low confidence"
+      },
+      {
+       "category": "robotics",
+       "readiness": 25,
+       "relevance": 45,
+       "hype": 90,
+       "substance": 30,
+       "reason": "Humanoid stage shows; Optimus remote-controlled"
+      },
+      {
+       "category": "frontier",
+       "readiness": 10,
+       "relevance": 15,
+       "hype": 60,
+       "substance": 25,
+       "reason": "Unchecked physics claim; rainfall dataset may aid flood studies"
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 74
+     }
+    },
+    "communities": {
+     "label": "Communities",
+     "relevant_stories": 195,
+     "signals": {
+      "volume": {
+       "proptech": 61,
+       "ai": 50,
+       "sustainability": 18,
+       "construction": 9,
+       "mobility": 1,
+       "robotics": 23,
+       "retail": 9,
+       "fintech": 4,
+       "frontier": 10,
+       "work_edu": 10
+      },
+      "deals": {
+       "proptech": 2,
+       "ai": 6,
+       "sustainability": 0,
+       "construction": 0,
+       "mobility": 0,
+       "robotics": 0,
+       "retail": 0,
+       "fintech": 1,
+       "frontier": 1,
+       "work_edu": 0
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 61,
+       "deals": 2,
+       "avg_prev": 64.0,
+       "change_pct": -5
+      },
+      {
+       "category": "ai",
+       "volume": 50,
+       "deals": 6,
+       "avg_prev": 51.0,
+       "change_pct": -2
+      },
+      {
+       "category": "sustainability",
+       "volume": 18,
+       "deals": 0,
+       "avg_prev": 13.0,
+       "change_pct": 38
+      },
+      {
+       "category": "construction",
+       "volume": 9,
+       "deals": 0,
+       "avg_prev": 4.5,
+       "change_pct": 100
+      },
+      {
+       "category": "mobility",
+       "volume": 1,
+       "deals": 0,
+       "avg_prev": 8.0,
+       "change_pct": -88
+      },
+      {
+       "category": "robotics",
+       "volume": 23,
+       "deals": 0,
+       "avg_prev": 16.5,
+       "change_pct": 39
+      },
+      {
+       "category": "retail",
+       "volume": 9,
+       "deals": 0,
+       "avg_prev": 7.0,
+       "change_pct": 29
+      },
+      {
+       "category": "fintech",
+       "volume": 4,
+       "deals": 1,
+       "avg_prev": 3.0,
+       "change_pct": 33
+      },
+      {
+       "category": "frontier",
+       "volume": 10,
+       "deals": 1,
+       "avg_prev": 5.5,
+       "change_pct": 82
+      },
+      {
+       "category": "work_edu",
+       "volume": 10,
+       "deals": 0,
+       "avg_prev": 6.0,
+       "change_pct": 67
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "Abu Dhabi pushes building CCTV compliance as security robots reach homes",
+     "takeaways": [
+      "Community safety took centre stage in Abu Dhabi: a building surveillance compliance campaign, a 2026–2030 police plan and storm readiness reviews all land on estate operations.",
+      "Security robotics moved into homes and estates, with Ring launching a home drone and enterprise patrol robot and Axon putting $1.2B into Skydio, extending last week's robotics-to-market shift.",
+      "Abu Dhabi demand stayed strong at Dh171bn in transactions, following October's 30% sales jump, while AI for tenant service and self-diagnosing building systems kept maturing."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Community safety, surveillance and resilience compliance",
+       "status": "new",
+       "evidence": "Abu Dhabi surveillance compliance campaign, Abu Dhabi Police 2026–2030 plan and emergency weather readiness review all appeared this week."
+      },
+      {
+       "trend": "Cleaning and security robotics for estates",
+       "status": "rising",
+       "evidence": "Ring security drone and patrol robot, Axon's $1.2B Skydio deal, Hoban residential robot trial; robotics stories up 39% on average."
+      },
+      {
+       "trend": "Abu Dhabi residential demand growth",
+       "status": "rising",
+       "evidence": "Abu Dhabi property transactions reached Dh171 billion ahead of IREIS, following October's 30% sales rise."
+      },
+      {
+       "trend": "AI-driven property and facility operations",
+       "status": "steady",
+       "evidence": "UAE landlords use AI for tenant requests; Signify lighting self-flags faults; Bilt resident OS; PropTech volume near average (-5%)."
+      },
+      {
+       "trend": "Gulf sovereign AI capacity and partnerships",
+       "status": "steady",
+       "evidence": "HUMAIN and Infra agreed $666.7M financing for Saudi AI infrastructure; fewer Abu Dhabi AI deals than in W45."
+      }
+     ],
+     "posts": [
+      {
+       "id": "abudhabilaunchescampaigntoimprovebuildin",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Abu Dhabi Monitoring and Control Centre",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi launches campaign to improve building surveillance compliance",
+       "summary": "Abu Dhabi has launched a campaign, branded Reassuring Vision, to strengthen visual surveillance compliance in buildings and boost safety.",
+       "why_it_matters": "Aldar's managed communities must audit CCTV coverage and records to meet tightening inspection expectations across 155,000 homes.",
+       "source": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/uae/abu-dhabi-campaign-building-surveillance-boost-safety",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-16/ui88sq4z/Screenshot-2026-11-16-at-9.16.56-AM.png?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,10,836,557"
+      },
+      {
+       "id": "abudhabipoliceunveilsambitious20262030st",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Abu Dhabi Police",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi Police unveils 2026–2030 strategic plan for security and safety",
+       "summary": "Abu Dhabi Police published a strategic plan for 2026–2030 aimed at strengthening security and safety across the emirate.",
+       "why_it_matters": "Community security teams should align patrols, data sharing and incident reporting with police priorities for the next five years.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-police-unveils-ambitious-20262030-strategic-plan-to-strengthen-security-and-safety-1.500743064",
+       "published": "2026-11-10",
+       "coverage": 4,
+       "also_covered_by": [
+        "مكتب أبوظبي الإعلامي",
+        "Yahoo Finance",
+        "Department of Energy (.gov)"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-10%2Fwy9uv5fv%2Fnewsml_afp_com_20261110T164441Z_doc_d73e8lk.jpeg?rect=0%2C115%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "abudhabireviewsemergencyreadinessaheadof",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Abu Dhabi authorities",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi reviews emergency readiness ahead of potential unstable weather",
+       "summary": "Authorities reviewed emergency preparedness as the UAE braced for two days of heavy rain.",
+       "why_it_matters": "Drainage, roof and basement checks and resident alerts are needed now to limit flood damage and service calls.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/amp/story/uae%2Fweather%2Fabu-dhabi-reviews-emergency-readiness-ahead-of-potential-unstable-weather-1.500745271",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-03-25%2Fyys6yzxm%2FSajesh-Chedambath.jpg?rect=0%2C155%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "globalinvestorsconvergeonireis2026asabud",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "IREIS 2026",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi property transactions surge to Dh171 billion as investors meet at IREIS",
+       "summary": "Global investors gathered at IREIS 2026 as Abu Dhabi property transactions reached Dh171 billion.",
+       "why_it_matters": "Strong transaction volumes signal more handovers and homes to manage, expanding the Communities service pipeline.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/global-investors-converge-on-ireis-2026-as-abu-dhabi-property-transactions-surge-to-dh171-billion-1.500744323",
+       "published": "2026-11-10",
+       "coverage": 3,
+       "also_covered_by": [
+        "Khaleej Times",
+        "Big News Network.com"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Flax9ctyq%2FWhatsApp-Image-2026-11-11-at-10.55.19.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "aihelpsuaelandlordsmanagerisingtenantser",
+       "category": "ai",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE landlords",
+       "amount_usd_m": null,
+       "headline": "UAE landlords turn to AI to manage rising tenant service demands",
+       "summary": "Landlords in the UAE are using AI tools to handle growing volumes of tenant service requests.",
+       "why_it_matters": "Local peers are automating request handling; Aldar should benchmark its resident service desk and AI triage tools.",
+       "source": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/business/ai-helps-uae-landlords-manage-rising-tenant-service-demands",
+       "published": "2026-11-09",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-10-14/y2brkjrz/Dubai-skyline-9.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,2192,1461"
+      },
+      {
+       "id": "dubaitenantscannowsplitrentpaymentsintos",
+       "category": "fintech",
+       "type": "product",
+       "region": "GCC",
+       "company": "Dubai rent instalment scheme",
+       "amount_usd_m": null,
+       "headline": "Dubai tenants can now split rent payments into smaller instalments",
+       "summary": "A new Dubai scheme allows tenants to pay rent in smaller instalments rather than a few large cheques.",
+       "why_it_matters": "Abu Dhabi residents may expect flexible rent payments; Aldar's leasing and collections should assess similar options.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/business/property/dubai-tenants-can-now-split-rent-payments-into-smaller-instalments-under-new-scheme-1.500742452",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "alsheraabecomesworldsfirstbuildingtoachi",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Al Shera'a",
+       "amount_usd_m": null,
+       "headline": "Dubai's Al Shera'a is first building to earn SPIRE Diamond smart rating",
+       "summary": "Al Shera'a became the world's first building to achieve the SPIRE Diamond rating for smart buildings.",
+       "why_it_matters": "Smart-building certification is emerging in the UAE and could become a benchmark for Aldar's managed assets.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c37a8qz-shera%25E2%2580%2599a-becomes-world%25E2%2580%2599s-first-building-achieve",
+       "published": "2026-11-10",
+       "coverage": 7,
+       "also_covered_by": [
+        "semivision",
+        "PR Newswire",
+        "Head Topics"
+       ]
+      },
+      {
+       "id": "greenroofsoutperformothergreeneryincooli",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE neighbourhood cooling study",
+       "amount_usd_m": null,
+       "headline": "Green roofs cool arid UAE residential neighbourhoods better than other greenery",
+       "summary": "Research found green roofs outperform other greenery types in cooling residential neighbourhoods in the UAE's arid climate.",
+       "why_it_matters": "Evidence can guide Aldar's landscaping and retrofit choices toward green roofs for heat reduction in communities.",
+       "source": "Bioengineer.org",
+       "url": "https://bioengineer.org/green-roofs-outperform-other-greenery-in-cooling-arid-uae-residential-neighborhoods/",
+       "published": "2026-11-13",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-10809.png"
+      },
+      {
+       "id": "dubaideveloperdhgexpandsintopropertymana",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "DHG",
+       "amount_usd_m": null,
+       "headline": "Dubai developer DHG expands into property management and holiday homes",
+       "summary": "DHG is adding property management and holiday-home operations to its development business.",
+       "why_it_matters": "Developers moving into management adds competition for third-party community and short-let management mandates.",
+       "source": "Arabian Business",
+       "url": "https://www.arabianbusiness.com/real-estate/dubai-developer-dhg-expands-into-property-management-and-holiday-homes",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "humaininfraagree6667mfinancingforsaudiai",
+       "category": "ai",
+       "type": "investment",
+       "region": "GCC",
+       "company": "HUMAIN",
+       "amount_usd_m": 666.7,
+       "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+       "summary": "Saudi AI company HUMAIN and Infra agreed $666.7M of financing to build AI infrastructure in the Kingdom.",
+       "why_it_matters": "Gulf AI capacity keeps growing, improving local access to AI services for facility and resident operations.",
+       "source": "Forbes Middle East",
+       "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+       "published": "2026-11-09",
+       "coverage": 9,
+       "also_covered_by": [
+        "ASHARQ AL-AWSAT English",
+        "Arabian Business",
+        "TechAfrica News"
+       ],
+       "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+      },
+      {
+       "id": "ringknownforitsdoorbellcameraslaunchesah",
+       "category": "robotics",
+       "type": "product",
+       "region": "North America",
+       "company": "Ring (Amazon)",
+       "amount_usd_m": null,
+       "headline": "Ring launches a home security drone and an enterprise security patrol robot",
+       "summary": "Ring, known for doorbell cameras, launched an indoor home security drone and an enterprise security robot adapted from Amazon's Alexa robot.",
+       "why_it_matters": "Mass-market security robots could supplement guard patrols in Aldar communities; worth a pilot evaluation.",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+       "published": "2026-11-10",
+       "coverage": 6,
+       "also_covered_by": [
+        "Facilities Dive",
+        "Beinsure",
+        "The American Bazaar"
+       ],
+       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Ring-drone.jpg?resize=1200,1200"
+      },
+      {
+       "id": "axoninvests12bintoskydioandbecomesitsusp",
+       "category": "robotics",
+       "type": "investment",
+       "region": "North America",
+       "company": "Axon / Skydio",
+       "amount_usd_m": 1200,
+       "headline": "Axon invests $1.2B in Skydio to distribute drones to US public safety",
+       "summary": "Axon invested $1.2B in drone maker Skydio and will distribute its drones to US public safety agencies under its Drone as First Responder programme.",
+       "why_it_matters": "Drone-first security response is scaling; large estates could use drones for perimeter checks and incident response.",
+       "source": "The Robot Report",
+       "url": "https://www.therobotreport.com/axon-invests-1-2b-into-skydio-and-becomes-its-u-s-public-safety-distributor/",
+       "published": "2026-11-09",
+       "coverage": 10,
+       "also_covered_by": [
+        "TechTarget",
+        "Advanced Manufacturing",
+        "DroneDJ"
+       ],
+       "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/skydio-featured.jpg"
+      },
+      {
+       "id": "hobangroupwilltestrunafutureresidentials",
+       "category": "robotics",
+       "type": "deployment",
+       "region": "Asia-Pacific",
+       "company": "Hoban Group",
+       "amount_usd_m": null,
+       "headline": "Korea's Hoban Group to test robot-based residential services",
+       "summary": "Korean developer Hoban Group will trial a future residential service model using robot technology.",
+       "why_it_matters": "A developer piloting robots for residents is a direct model for Aldar's community service robotics trials.",
+       "source": "매일경제",
+       "url": "https://www.mk.co.kr/en/realestate/12209598",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://pimg.mk.co.kr/news/cms/202611/16/news-p.v1.20261116.fec5a4acc61943c489229b152e0ea397_R.jpg"
+      },
+      {
+       "id": "collectiveresidentialinthebiltneighborho",
+       "category": "proptech",
+       "type": "deployment",
+       "region": "North America",
+       "company": "Bilt / Collective Residential",
+       "amount_usd_m": null,
+       "headline": "Collective Residential adopts Bilt Neighborhood OS to unify resident experience",
+       "summary": "Collective Residential is using Bilt's Neighborhood OS to connect resident services in and around the home, including local neighbourhood offers.",
+       "why_it_matters": "Shows how a single resident app linking homes and local retail could deepen engagement in Aldar communities.",
+       "source": "Bilt Rewards",
+       "url": "https://newsroom.biltrewards.com/CollectiveResidential-neighborhoodOS",
+       "published": "2026-11-10",
+       "coverage": 2,
+       "also_covered_by": [
+        "StreetInsider"
+       ],
+       "image": "https://framerusercontent.com/images/EmPwtfexyIbzU0Tz4l06H1rz2tE.png?width=5760&height=3240"
+      },
+      {
+       "id": "signifysinteractupdateletslightingnetwor",
+       "category": "proptech",
+       "type": "product",
+       "region": "Global",
+       "company": "Signify",
+       "amount_usd_m": null,
+       "headline": "Signify's Interact update lets lighting networks flag their own faults",
+       "summary": "Signify updated its Interact connected lighting platform so lighting networks can detect and report their own faults.",
+       "why_it_matters": "Self-reporting street and common-area lighting cuts inspection rounds and speeds repairs for maintenance teams.",
+       "source": "MarketScale",
+       "url": "https://www.marketscale.com/industries/building-management/signifys-interact-update-lets-lighting-networks-flag-their-own-faults",
+       "published": "2026-11-15",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://res.cloudinary.com/marketscalecms/image/upload/f_auto,q_auto/v1/payload/media/news-cover-signifys-interact-update-lets-lighting-networks-flag-their-own-faults?_a=BAMAABiw0"
+      },
+      {
+       "id": "autodesktandemwhatearlydigitaltwindeploy",
+       "category": "proptech",
+       "type": "trend",
+       "region": "North America",
+       "company": "Autodesk Tandem",
+       "amount_usd_m": null,
+       "headline": "Autodesk shares lessons on real value from early digital twin deployments",
+       "summary": "Autodesk outlined what early Tandem digital twin deployments revealed about where operational value is delivered.",
+       "why_it_matters": "Practical lessons help Aldar scope digital twins for asset maintenance rather than costly showcase projects.",
+       "source": "Autodesk",
+       "url": "https://www.autodesk.com/autodesk-university/ja/class/Autodesk-Tandem-What-Early-Digital-Twin-Deployments-Taught-Us-About-Real-Value-2026",
+       "published": "2026-11-11",
+       "coverage": 6,
+       "also_covered_by": [
+        "Petri IT Knowledgebase",
+        "The Fast Mode",
+        "BBC"
+       ]
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Press / X",
+       "date": "2026-11-13",
+       "title": "Tesla Cybercab goes on sale for $29,990, slated for December deliveries",
+       "category": "mobility",
+       "views_reported": "Not verified",
+       "views_source": "No dated source gave view counts",
+       "what_shows": "Two-seat Cybercab with no steering wheel or pedals, $29,990 plus $299/month Autonomy Subscription and $1,000 deposit. Invite-only orders; deliveries targeted December 2026 in Austin only; cannot be driven manually outside supported autonomous zones.",
+       "what_behind": "Tesla's order page as reported by Teslarati, repeated by AOL and Admiral Markets. Limited Austin robotaxi service since September 2026. Musk says subscription is too high. Self-driving quality and wider rollout remain promises.",
+       "checks": {
+        "available": "no",
+        "corroborated": "yes",
+        "deployed": "no",
+        "scaled": "no",
+        "gcc": "no"
+       },
+       "verdict": "watch",
+       "fit": "Low",
+       "aldar_fit_area": "Future community mobility: drop-off bays, parking design, gate access in new masterplans",
+       "action": "Watch",
+       "leadership_line": "It's a real product in one US city with tight limits; nothing changes our communities yet, but we're tracking robotaxi pick-up needs for future masterplans.",
+       "assessed_from": "Trade-press reports of Tesla's order page (13–15 Nov)",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Teslarati: Cybercab on sale",
+         "url": "https://www.teslarati.com/tesla-cybercab-29990-december-deliveries/"
+        },
+        {
+         "label": "Teslarati: MKBHD order",
+         "url": "https://www.teslarati.com/mkbhd-tesla-cybercab-bet/"
+        },
+        {
+         "label": "AOL (snippet)",
+         "url": "https://www.aol.com/articles/tesla-makes-major-cybercab-announcement-014928000.html"
+        },
+        {
+         "label": "Admiral Markets (snippet)",
+         "url": "https://admiralmarkets.com/education/articles/shares/tesla-cybercab-price-orders-tsla"
+        }
+       ]
+      },
+      {
+       "platform": "X",
+       "date": "2026-11-12",
+       "title": "Meet Gemini 4 Hydrogen",
+       "category": "ai",
+       "views_reported": "41.4K views",
+       "views_source": "X counter in search snapshot about 3 days after post; not final",
+       "what_shows": "Fast, low-cost model for coding, document work and multi-step agent tasks, rolling out to all users in Gemini app, Search and AI Studio, and all API tiers, at $1.50 per million input tokens.",
+       "what_behind": "Google's own claims, including up to 2.5x faster than Gemini 3.8 Flash. VentureBeat calls it faster, smarter but pricier than the Flash model it replaces. No independent benchmarks seen.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "yes",
+        "deployed": "unknown",
+        "scaled": "unknown",
+        "gcc": "unknown"
+       },
+       "verdict": "real",
+       "fit": "Medium",
+       "aldar_fit_area": "Resident request triage, work-order summaries, service-charge queries and contractor invoices, possibly via current vendors",
+       "action": "Act",
+       "leadership_line": "It's a cheaper, faster AI model available now; we'll test it against what our service desk tools already use before deciding anything.",
+       "assessed_from": "Google's X post plus VentureBeat, GCN and ResultSense reports (12–13 Nov)",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Google on X",
+         "url": "https://x.com/Google/status/2120941989948457042"
+        },
+        {
+         "label": "VentureBeat (snippet)",
+         "url": "https://venturebeat.com/technology/google-launches-gemini-4-hydrogen-a-faster-smarter-pricier-flash-successor"
+        },
+        {
+         "label": "ResultSense (snippet)",
+         "url": "https://www.resultsense.com/news/2026-11-13-google-gemini-4-hydrogen-launch/"
+        },
+        {
+         "label": "GCN (snippet)",
+         "url": "https://gcn.com/google-gemini-4-hydrogen-coding/23269/"
+        }
+       ]
+      },
+      {
+       "platform": "COP31 / UNEP / trade press",
+       "date": "2026-10-29",
+       "title": "COP31: Antalya Compact for Energy Efficient Buildings",
+       "category": "sustainability",
+       "views_reported": "Not verified",
+       "views_source": "No reach data found",
+       "what_shows": "Voluntary pledge to cut operational building energy intensity 25% by 2035 versus 2020, favouring demand reduction and electrified heating, cooling and appliances. Six priority areas, backed by GlobalABC. COP31 also awarded nine buildings, many for efficient cooling.",
+       "what_behind": "Government and UN pledge with no binding enforcement in sources. Endorsements announced around 13 Nov (snippet). UAE endorsement could not be confirmed.",
+       "checks": {
+        "available": "no",
+        "corroborated": "yes",
+        "deployed": "no",
+        "scaled": "no",
+        "gcc": "yes"
+       },
+       "verdict": "watch",
+       "fit": "High",
+       "aldar_fit_area": "FM energy, cooling and chiller operations, ESG reporting for Aldar Estates",
+       "action": "Watch",
+       "leadership_line": "It targets the energy existing buildings use, which is what our FM teams control, so we're checking that we can measure our 2020 baseline.",
+       "assessed_from": "COP31 Presidency, UNEP and trade-press pages (29 Oct – 16 Nov), partly snippets",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "COP31 Presidency (snippet)",
+         "url": "https://cop31.tr/news-detail/cop31-launches-antalya-compact-for-energy-efficient-buildings"
+        },
+        {
+         "label": "UNEP press release (snippet)",
+         "url": "https://www.unep.org/en/news-and-stories/press-release/cop31-awards-recognise-nine-buildings-delivering-climate-solutions"
+        },
+        {
+         "label": "Cooling Post (snippet)",
+         "url": "https://www.coolingpost.com/world-news/cop31-honours-nine-buildings-delivering-climate-solutions/"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Vessla",
+       "category": "ai",
+       "what": "Stockholm AI agents running property operations across systems, e.g. maintenance requests end to end. €2.94M pre-seed led by Seedcamp.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 0,
+        "partners": 2,
+        "gcc": 0
+       },
+       "why": "Targets cross-system work filling Aldar Estates' service desks. Claims large Nordic owners but names none.",
+       "source": {
+        "label": "PropTech Connect",
+        "url": "https://proptechconnect.com/vessla-raised-e294-million-to-bring-ai-agents-to-property-management/"
+       },
+       "total": 3,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Vensum Power",
+       "category": "sustainability",
+       "what": "Software-controlled power conversion cutting electricity losses. $10.06M Series A from Lifeline Ventures and Grid VC.",
+       "scores": {
+        "funding": 2,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Learning case for community solar and EV-charging upgrades; fit to our assets unknown.",
+       "source": {
+        "label": "Parsers weekly funding digest",
+        "url": "https://parsers.substack.com/p/funding-rounds-report-weekly-of-november-99c"
+       },
+       "total": 3,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Cortas",
+       "category": "proptech",
+       "what": "Copenhagen property manager building its own software. About €1.47M pre-seed from PSV Tech, JRNY Capital, EIFO and others.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Small model of an operator owning its software; useful for Aldar Estates' build-versus-buy thinking.",
+       "source": {
+        "label": "ArcticStartup",
+        "url": "https://arcticstartup.com/cortas-raises-e1-47-million-pre-seed/"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Ottonomy IO",
+       "category": "robotics",
+       "what": "Autonomous indoor and outdoor delivery robots. Raised $4.2M, round type not given.",
+       "scores": {
+        "funding": 2,
+        "customers": 0,
+        "scale": 0,
+        "partners": 0,
+        "gcc": 0
+       },
+       "why": "Possible parcel and last-metre delivery pilot in gated communities and towers. Customers and GCC presence unverified.",
+       "source": {
+        "label": "Parsers weekly funding digest",
+        "url": "https://parsers.substack.com/p/funding-rounds-report-weekly-of-november-99c"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "proptech",
+       "readiness": 70,
+       "relevance": 95,
+       "hype": 55,
+       "substance": 65,
+       "reason": "Steady funding (EliseAI, Supa, Vessla); core of our business"
+      },
+      {
+       "category": "ai",
+       "readiness": 65,
+       "relevance": 85,
+       "hype": 90,
+       "substance": 65,
+       "reason": "Gemini 4 Hydrogen widely available; operations agents still early"
+      },
+      {
+       "category": "sustainability",
+       "readiness": 75,
+       "relevance": 85,
+       "hype": 45,
+       "substance": 75,
+       "reason": "Mature technology; COP31 pledge targets existing buildings"
+      },
+      {
+       "category": "construction",
+       "readiness": 50,
+       "relevance": 35,
+       "hype": 45,
+       "substance": 50,
+       "reason": "Active funding but upstream of Communities"
+      },
+      {
+       "category": "mobility",
+       "readiness": 30,
+       "relevance": 50,
+       "hype": 85,
+       "substance": 35,
+       "reason": "Cybercab buzz, but Austin only and undelivered"
+      },
+      {
+       "category": "robotics",
+       "readiness": 35,
+       "relevance": 65,
+       "hype": 80,
+       "substance": 40,
+       "reason": "Logistics robots real; home cleaning and security robots early"
+      },
+      {
+       "category": "retail",
+       "readiness": 55,
+       "relevance": 60,
+       "hype": 40,
+       "substance": 45,
+       "reason": "Thin evidence; resident experience mostly covered by proptech"
+      },
+      {
+       "category": "fintech",
+       "readiness": 60,
+       "relevance": 40,
+       "hype": 35,
+       "substance": 55,
+       "reason": "Small deals; rent and service-charge payments a modest lever"
+      },
+      {
+       "category": "frontier",
+       "readiness": 10,
+       "relevance": 10,
+       "hype": 70,
+       "substance": 30,
+       "reason": "Starship catch and Plural fund; no Communities link"
+      },
+      {
+       "category": "work_edu",
+       "readiness": 50,
+       "relevance": 55,
+       "hype": 40,
+       "substance": 40,
+       "reason": "No sources this week; relevant for FM workforce training"
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 92
+     }
+    },
+    "hospitality": {
+     "label": "Hospitality",
+     "relevant_stories": 210,
+     "signals": {
+      "volume": {
+       "proptech": 60,
+       "ai": 38,
+       "sustainability": 12,
+       "construction": 7,
+       "mobility": 5,
+       "robotics": 12,
+       "retail": 37,
+       "fintech": 6,
+       "frontier": 29,
+       "work_edu": 4
+      },
+      "deals": {
+       "proptech": 5,
+       "ai": 14,
+       "sustainability": 2,
+       "construction": 1,
+       "mobility": 1,
+       "robotics": 0,
+       "retail": 1,
+       "fintech": 3,
+       "frontier": 2,
+       "work_edu": 0
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 60,
+       "deals": 5,
+       "avg_prev": 62.5,
+       "change_pct": -4
+      },
+      {
+       "category": "ai",
+       "volume": 38,
+       "deals": 14,
+       "avg_prev": 40.5,
+       "change_pct": -6
+      },
+      {
+       "category": "sustainability",
+       "volume": 12,
+       "deals": 2,
+       "avg_prev": 10.5,
+       "change_pct": 14
+      },
+      {
+       "category": "construction",
+       "volume": 7,
+       "deals": 1,
+       "avg_prev": 2.5,
+       "change_pct": 180
+      },
+      {
+       "category": "mobility",
+       "volume": 5,
+       "deals": 1,
+       "avg_prev": 10.0,
+       "change_pct": -50
+      },
+      {
+       "category": "robotics",
+       "volume": 12,
+       "deals": 0,
+       "avg_prev": 15.5,
+       "change_pct": -23
+      },
+      {
+       "category": "retail",
+       "volume": 37,
+       "deals": 1,
+       "avg_prev": 33.0,
+       "change_pct": 12
+      },
+      {
+       "category": "fintech",
+       "volume": 6,
+       "deals": 3,
+       "avg_prev": 4.5,
+       "change_pct": 33
+      },
+      {
+       "category": "frontier",
+       "volume": 29,
+       "deals": 2,
+       "avg_prev": 29.0,
+       "change_pct": 0
+      },
+      {
+       "category": "work_edu",
+       "volume": 4,
+       "deals": 0,
+       "avg_prev": 3.0,
+       "change_pct": 33
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "OpenAI buys travel startup Odessia as AI agents push into trip booking",
+     "takeaways": [
+      "Agentic AI in travel accelerated: OpenAI bought travel startup Odessia, United stands alone in blocking AI booking agents, and Google urges hotels to court a 'machine audience', extending a third straight week of this signal.",
+      "Conflict pressure on Gulf hotels persists, with UAE and Saudi hotels seeing no relief, while F1 confirming the Abu Dhabi finale secures a key Yas Island demand peak.",
+      "Gulf AI build-out continued at a steadier pace than last week's OpenAI–ADNOC–G42 deal, led by HUMAIN's $666.7M Saudi infrastructure financing and Nextgen joining OpenAI's partner network."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Agentic AI in travel, guest service and discovery",
+       "status": "rising",
+       "evidence": "OpenAI acquired Odessia [84]; United blocks AI booking agents [57]; Google tells hoteliers to target machines [101]; Arabic voice AI in Saudi [39]."
+      },
+      {
+       "trend": "Regional resilience after conflict",
+       "status": "rising",
+       "evidence": "UAE and Saudi hotels see no relief as Iran conflict drags on [24]; F1 confirms Abu Dhabi finale despite backup planning [30]."
+      },
+      {
+       "trend": "Gulf AI capital and compute alliances",
+       "status": "steady",
+       "evidence": "HUMAIN–Infra $666.7M financing [10] and Nextgen's OpenAI partnership [16] follow last week's ADNOC–G42 deal."
+      },
+      {
+       "trend": "Saudi hospitality and leisure capacity build-out",
+       "status": "steady",
+       "evidence": "Global hotel brands keep betting on Saudi Arabia [17], continuing the supply build-out tracked in prior weeks."
+      },
+      {
+       "trend": "Service robots in leisure settings",
+       "status": "steady",
+       "evidence": "Zipline drones delivered Chipotle to PGA Tour golfers [104]; robotics volume fell 23% versus average."
+      }
+     ],
+     "posts": [
+      {
+       "id": "openaiacquiresodessiatravelstartupcreate",
+       "category": "ai",
+       "type": "investment",
+       "region": "Global",
+       "company": "OpenAI",
+       "amount_usd_m": null,
+       "headline": "OpenAI acquires Odessia, travel startup founded by Sonder's founder",
+       "summary": "OpenAI bought Odessia, a travel startup created by the founder of short-stay operator Sonder, signalling a push into AI-led trip planning and booking.",
+       "why_it_matters": "ChatGPT could become a direct booking front door, so Aldar hotels need structured, AI-readable inventory and rates.",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
+       "published": "2026-11-10",
+       "coverage": 5,
+       "also_covered_by": [
+        "The American Bazaar",
+        "Pasquale Pillitteri",
+        "Sixteen:Nine"
+       ],
+       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2207801992.jpg?resize=1200,801"
+      },
+      {
+       "id": "unitedairlinesaloneinblockingaiagentsfro",
+       "category": "ai",
+       "type": "trend",
+       "region": "Global",
+       "company": "United Airlines",
+       "amount_usd_m": null,
+       "headline": "United alone in blocking AI agents from booking flights",
+       "summary": "United Airlines blocks AI agents from booking flights, while rival airlines allow them and say customers assume the risk.",
+       "why_it_matters": "Aldar needs its own policy on agent bookings: allow, block or partner, and how to handle disputes and fraud.",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/11/12/united-airlines-blocks-ai-agents-booking-flights/",
+       "published": "2026-11-10",
+       "coverage": 19,
+       "also_covered_by": [
+        "www.trendingtopics.eu",
+        "Yahoo Finance",
+        "Unite.AI"
+       ]
+      },
+      {
+       "id": "hoteliersshouldtargetmachineaudiencesays",
+       "category": "retail",
+       "type": "trend",
+       "region": "Europe",
+       "company": "Google",
+       "amount_usd_m": null,
+       "headline": "Google UK travel lead tells hoteliers to target the 'machine audience'",
+       "summary": "Google's UK travel lead says hotels should optimise content for AI systems that increasingly research and recommend stays on guests' behalf.",
+       "why_it_matters": "Aldar's hotel and beach club content should be audited for visibility in AI search and assistants.",
+       "source": "The Caterer",
+       "url": "https://www.thecaterer.com/news/hoteliers-should-target-machine-audience-says-google-uks-travel-lead",
+       "published": "2026-11-11",
+       "coverage": 3,
+       "also_covered_by": [
+        "Retail News Asia",
+        "Hospitality Net"
+       ],
+       "image": "https://dm1igrl0afsra.cloudfront.net/AcuCustom/Sitename/DAM/158/shutterstock_2761282153_hospitality_ai_search_cred_koshiro_k_Main.jpg"
+      },
+      {
+       "id": "whileiranconflictdragsontheresnorelieffo",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE and Saudi hotels",
+       "amount_usd_m": null,
+       "headline": "Iran conflict drags on with no relief for UAE and Saudi hotels",
+       "summary": "Travel Weekly reports hotels in the UAE and Saudi Arabia continue to face pressure as the Iran conflict persists.",
+       "why_it_matters": "Demand softness argues for flexible pricing, domestic and GCC source-market campaigns and cost discipline across Aldar's portfolio.",
+       "source": "Travel Weekly",
+       "url": "https://www.travelweekly.com/Middle-East-Africa-Travel/no-relief-for-uae-and-saudi-hotels",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "f1confirmsqatarabudhabifinaleasimoladrop",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Formula 1",
+       "amount_usd_m": null,
+       "headline": "F1 confirms Qatar and Abu Dhabi finale, dropping Imola as backup",
+       "summary": "Formula 1 confirmed the season will end with races in Qatar and Abu Dhabi, removing Imola as a contingency venue.",
+       "why_it_matters": "Secures the Yas Island race-week peak for Aldar hotels, marinas and beach clubs amid regional uncertainty.",
+       "source": "The Bangladesh Monitor",
+       "url": "https://www.bangladeshmonitor.com.bd/en/f1-confirms-qatar-abu-dhabi-finale-as-imola-dropped-as-backup",
+       "published": "2026-11-14",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://m360ict.s3.ap-south-1.amazonaws.com/monitor-website-storage/news-media-files/3a61e3be273679d236e3203b.webp"
+      },
+      {
+       "id": "formula1partnerswitharcherforfutureelect",
+       "category": "mobility",
+       "type": "deployment",
+       "region": "Global",
+       "company": "Archer Aviation",
+       "amount_usd_m": null,
+       "headline": "Formula 1 partners with Archer on future electric air taxi service",
+       "summary": "Formula 1 and Archer agreed a partnership that could bring electric air taxi flights to races.",
+       "why_it_matters": "Air taxi links at race weekends could reshape Yas Island guest arrivals; Aldar should plan landing and lounge options.",
+       "source": "FLYING Magazine",
+       "url": "https://www.flyingmag.com/formula-1-archer-aviation-electric-air-taxi/",
+       "published": "2026-11-12",
+       "coverage": 4,
+       "also_covered_by": [
+        "Archer Aviation",
+        "Investing.com",
+        "Speedway Digest"
+       ],
+       "image": "https://www.flyingmag.com/wp-content/uploads/2026/11/Image-1.jpeg"
+      },
+      {
+       "id": "humaininfraagree6667mfinancingforsaudiai",
+       "category": "ai",
+       "type": "investment",
+       "region": "GCC",
+       "company": "HUMAIN",
+       "amount_usd_m": 666.7,
+       "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+       "summary": "Saudi AI company HUMAIN and Infra agreed $666.7M in financing to build AI infrastructure in the Kingdom.",
+       "why_it_matters": "Saudi compute build-out strengthens regional AI tools, including Arabic models Aldar could use for guest service.",
+       "source": "Forbes Middle East",
+       "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+       "published": "2026-11-09",
+       "coverage": 9,
+       "also_covered_by": [
+        "ASHARQ AL-AWSAT English",
+        "Arabian Business",
+        "TechAfrica News"
+       ],
+       "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+      },
+      {
+       "id": "uaesnextgenjoinsopenaiselectpartnertodri",
+       "category": "ai",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "Nextgen",
+       "amount_usd_m": null,
+       "headline": "UAE's Nextgen joins OpenAI select partner programme",
+       "summary": "UAE firm Nextgen became an OpenAI select partner to drive AI integration across key sectors.",
+       "why_it_matters": "Gives Aldar Hospitality a local implementation partner option for OpenAI-based guest and operations tools.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/amp/story/uae%2Fuaes-nextgen-joins-openai-select-partner-to-drive-ai-integration-across-key-sectors-1.500742148",
+       "published": "2026-11-10",
+       "coverage": 2,
+       "also_covered_by": [
+        "CairoScene"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-09-29%2Ftor6exej%2FAgentic-AI?rect=0%2C174%2C3161%2C1660&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "howtelnyxbringsarabicvoiceaitosaudibusin",
+       "category": "ai",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Telnyx",
+       "amount_usd_m": null,
+       "headline": "Telnyx brings Arabic voice AI to Saudi businesses",
+       "summary": "Telnyx is offering Arabic-language voice AI for business use in Saudi Arabia.",
+       "why_it_matters": "Arabic voice agents could handle reservations and concierge calls for Aldar hotels and clubs around the clock.",
+       "source": "The Business Journals",
+       "url": "https://www.bizjournals.com/bizjournals/news/2026/11/12/telnyx-arabic-voice-ai-saudi-business.html",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "84and15hotelsarehandingaitoeveryoneexcep",
+       "category": "retail",
+       "type": "trend",
+       "region": "Global",
+       "company": "Hotel industry",
+       "amount_usd_m": null,
+       "headline": "Hotels give AI to 84% of staff roles but only 15% guest-facing",
+       "summary": "Hospitality Net analysis finds hotels deploy AI widely in back-office roles but rarely equip frontline staff who interact with guests.",
+       "why_it_matters": "Equipping Aldar's front desk, concierge and club staff with AI tools is an underused service lever.",
+       "source": "Hospitality Net",
+       "url": "https://www.hospitalitynet.org/opinion/4135356/84-and-15-hotels-are-handing-ai-to-everyone-except-the-people-who-touch-the-guest",
+       "published": "2026-11-09",
+       "coverage": 4,
+       "also_covered_by": [
+        "NDTV Profit",
+        "CIO South Africa",
+        "Inside the Magic"
+       ]
+      },
+      {
+       "id": "radissonhotelgroupdeploysyipystandardspl",
+       "category": "retail",
+       "type": "deployment",
+       "region": "Global",
+       "company": "Radisson Hotel Group",
+       "amount_usd_m": null,
+       "headline": "Radisson deploys Yipy standards platform across 1,000-plus hotels",
+       "summary": "Radisson Hotel Group rolled out the Yipy digital brand-standards platform across more than 1,000 properties.",
+       "why_it_matters": "A model for digitising standards and audits across Aldar's 12 hotels and 8 leisure venues.",
+       "source": "ET TravelWorld",
+       "url": "https://travel.economictimes.indiatimes.com/news/technology/radisson-hotel-group-deploys-yipy-standards-platform-across-1000-plus-properties/135849999",
+       "published": "2026-11-15",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://etimg.etb2bimg.com/thumb/msid-135849999,imgsize-1510400,width-1200,height=627,overlay-ettravel,resizemode-75/technology/radisson-hotel-group-deploys-yipy-standards-platform-across-1000-plus-properties.jpg"
+      },
+      {
+       "id": "novusloyaltyopensdubaiofficetostrengthen",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Novus Loyalty",
+       "amount_usd_m": null,
+       "headline": "Novus Loyalty opens Dubai office for AI-powered enterprise loyalty",
+       "summary": "Novus Loyalty opened a Dubai office to expand its AI-driven enterprise loyalty platform across the GCC and MENA.",
+       "why_it_matters": "A local vendor option as Aldar weighs loyalty responses to Dubai's destination membership scheme.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/business/corporate-news/novus-loyalty-opens-dubai-office-to-strengthen-ai-powered-enterprise-loyalty-across-the-gcc-and-mena-1.500742640",
+       "published": "2026-11-09",
+       "coverage": 35,
+       "also_covered_by": [
+        "Yahoo Finance",
+        "Business News This Week",
+        "MarTech"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-10%2F5gkngpip%2FWhatsApp-Image-2026-11-10-at-10.50.07-AM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "whyglobalhospitalitybrandsarebettingonsa",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Global hotel brands",
+       "amount_usd_m": null,
+       "headline": "Global hospitality brands keep betting on Saudi Arabia",
+       "summary": "Arab News examines why international hotel groups continue expanding in Saudi Arabia.",
+       "why_it_matters": "Growing Saudi leisure supply competes for GCC weekenders and international tourists Aldar targets.",
+       "source": "Arab News",
+       "url": "https://www.arabnews.com/tourism-transport/why-global-hospitality-brands-are-betting-on-saudi-arabia-3011634",
+       "published": "2026-11-12",
+       "coverage": 2,
+       "also_covered_by": [
+        "Travel Daily Media"
+       ],
+       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1794568680170-2c7a6e5c5df41db4.png"
+      },
+      {
+       "id": "gulftourismgrowthraisesurgencytoimprovev",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Gulf tourism sector",
+       "amount_usd_m": null,
+       "headline": "Gulf tourism growth raises urgency to improve visitor experiences",
+       "summary": "Consultancy-me analysis says rapid Gulf tourism growth makes visitor experience improvements more urgent.",
+       "why_it_matters": "Experience quality, not just capacity, will decide share; Aldar should prioritise guest journey upgrades.",
+       "source": "Consultancy-me.com",
+       "url": "https://www.consultancy-me.com/news/amp/14809/gulf-tourism-growth-raises-urgency-to-improve-visitor-experiences",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://www.consultancy-me.com/illustrations/news/spotlight/2026-11-10-082615327-Gulf_tourism_growth_raises_urgency_to_improve_visitor_experiences.jpg?webp"
+      },
+      {
+       "id": "theendofpassportsisneardubaiairportsceos",
+       "category": "mobility",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Dubai Airports",
+       "amount_usd_m": null,
+       "headline": "Dubai Airports CEO says travellers may soon leave passports at home",
+       "summary": "Dubai Airports' CEO said biometric systems could soon let travellers pass through without physical passports.",
+       "why_it_matters": "Biometric travel raises guest expectations for seamless, ID-free check-in at Aldar hotels.",
+       "source": "Gulf Business",
+       "url": "https://gulfbusiness.com/en/2026/tech/the-end-of-passports-is-near-dubai-airports-ceo-says-travellers-could-soon-leave-them-at-home/",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "chipotleandziplinedeliverburritosbydrone",
+       "category": "robotics",
+       "type": "deployment",
+       "region": "Global",
+       "company": "Zipline",
+       "amount_usd_m": null,
+       "headline": "Chipotle and Zipline deliver burritos by drone to PGA Tour golfers",
+       "summary": "Zipline drones delivered Chipotle food to golfers at a PGA Tour event.",
+       "why_it_matters": "On-course drone F&B delivery is a pilot idea for Aldar's golf courses and beach clubs.",
+       "source": "Dronelife",
+       "url": "https://dronelife.com/2026/11/13/chipotle-zipline-drone-delivery-pga-tour/",
+       "published": "2026-11-13",
+       "coverage": 2,
+       "also_covered_by": [
+        "DroneDJ"
+       ],
+       "image": "https://dronelife.com/wp-content/uploads/2025/08/Zipotle-Final-Photo--scaled-e1755788722192.jpg"
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Tech and trade press",
+       "date": "2026-11-10",
+       "title": "OpenAI launches \"Businesses in ChatGPT\" (beta)",
+       "category": "ai",
+       "views_reported": "Not verified",
+       "views_source": "No reach figure given; OpenAI claims 1.2B weekly ChatGPT users (via Unite.AI, Quartz)",
+       "what_shows": "A Business Hub where companies claim and verify profiles, correct information, add product feeds and see mention and click data. Business Agents, which can be sponsored as ChatGPT Ads landing points, are limited to eligible US businesses at launch.",
+       "what_behind": "An OpenAI announcement following a September Sponsored Agents test. No verification details are published. Expansion has no dates, and pricing is unconfirmed. OpenAI reportedly cut back in-ChatGPT hotel booking plans in March 2026.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "yes",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "real",
+       "fit": "High",
+       "aldar_fit_area": "Direct booking, distribution, digital marketing and revenue; guest discovery and pre-arrival across all 12 hotels",
+       "action": "Act",
+       "leadership_line": "ChatGPT now has its own Google Business Profile; we're claiming ours so AI describes our hotels correctly, and will assess booking agents when they launch outside the US.",
+       "assessed_from": "OpenAI statements reported by the press, plus one independent hands-on test",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Unite.AI",
+         "url": "https://www.unite.ai/openai-launches-business-hub-and-business-agents-in-chatgpt/"
+        },
+        {
+         "label": "Quartz",
+         "url": "https://qz.com/openai-chatgpt-business-profiles-ai-agents-111126"
+        },
+        {
+         "label": "PYMNTS",
+         "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-gives-businesses-new-tools-to-reach-chatgpt-users/"
+        },
+        {
+         "label": "Free Press Journal",
+         "url": "https://www.freepressjournal.in/tech/openai-launches-businesses-in-chatgpt-letting-companies-claim-profiles-deploy-ai-agents"
+        }
+       ]
+      },
+      {
+       "platform": "Live event / Euronews video",
+       "date": "2026-11-13",
+       "title": "Humanoid robots headline Web Summit 2026, Lisbon",
+       "category": "robotics",
+       "views_reported": "Not verified",
+       "views_source": "Euronews: ~70,000 event participants and thousands of spectators; attendance figures, not demo views",
+       "what_shows": "Nine AgiBot humanoids performed a synchronised dance, humanoids appeared as official speakers, and Galbot showed a wheeled two-armed robot for shops, pharmacies and factories.",
+       "what_behind": "Staged performances by Chinese robotics firms, with no deployment data. At a separate Austin demo, Tesla's Optimus was remotely controlled by a person.",
+       "checks": {
+        "available": "unknown",
+        "corroborated": "yes",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "hype",
+       "fit": "Low",
+       "aldar_fit_area": "Novelty attraction for beach club or hotel events; back-of-house logistics much later",
+       "action": "Watch",
+       "leadership_line": "The Lisbon robots were choreographed shows; nothing yet shows humanoids can do hotel work reliably, so we're watching, not buying.",
+       "assessed_from": "Press reports of demos only; no customer or performance data",
+       "video_url": "https://www.euronews.com/video/2026/11/13/portugal-humanoid-robots-take-centre-stage-at-web-summit-2026",
+       "corroboration": [
+        {
+         "label": "Interesting Engineering on Optimus teleoperation",
+         "url": "https://interestingengineering.com/ai-robotics/what-could-teslas-optimus-humanoid-robot-actually-do-in-2027"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Hudini",
+       "category": "proptech",
+       "what": "Its integration enabled Vingcard phone and watch wallet keys across 3 Orascom properties (500+ rooms) in El Gouna, Egypt.",
+       "scores": {
+        "funding": 0,
+        "customers": 3,
+        "scale": 2,
+        "partners": 3,
+        "gcc": 3
+       },
+       "why": "A regional reference for keyless, app-free arrival that could be piloted at an Aldar hotel.",
+       "source": {
+        "label": "MarketScale",
+        "url": "https://marketscale.com/industries/hospitality/vingcards-first-mena-wallet-keys-let-el-gouna-guests-skip-the-hotel-app"
+       },
+       "total": 11,
+       "verdict": "watch"
+      },
+      {
+       "name": "AI Hospitality Group",
+       "category": "work_edu",
+       "what": "An \"AI-native\" Dallas hotel operator using 60+ AI agents for revenue, accounting, marketing and recruiting; $7.5M seed.",
+       "scores": {
+        "funding": 2,
+        "customers": 2,
+        "scale": 1,
+        "partners": 2,
+        "gcc": 0
+       },
+       "why": "A benchmark for an AI-run back office and leaner staffing; its margin and staffing claims are company statements.",
+       "source": {
+        "label": "Dallas Innovates",
+        "url": "https://dallasinnovates.com/dallas-startup-ai-hospitality-group-raises-7-5m-to-manage-hotels-with-ai-agents/"
+       },
+       "total": 7,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Traversing.ai",
+       "category": "ai",
+       "what": "Lets guests check availability, book and pay at Rio Hotel & Casino, Las Vegas, inside ChatGPT, and handles post-check-in service requests.",
+       "scores": {
+        "funding": 0,
+        "customers": 2,
+        "scale": 1,
+        "partners": 1,
+        "gcc": 1
+       },
+       "why": "A working example of AI-assistant direct booking; a pilot is plausible once ChatGPT features reach the UAE.",
+       "source": {
+        "label": "Trend Hunter",
+        "url": "https://trendhunter.com/trends/chat-based-hotel-bookings"
+       },
+       "total": 5,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Payn",
+       "category": "fintech",
+       "what": "Automates cancellation and no-show fee collection in 14 languages; now connected to Canon's PREVAIL hotel system in Japan.",
+       "scores": {
+        "funding": 0,
+        "customers": 0,
+        "scale": 0,
+        "partners": 3,
+        "gcc": 0
+       },
+       "why": "A learn-from case for recovering lost revenue; no sign of a GCC presence.",
+       "source": {
+        "label": "Russian Tourism News",
+        "url": "https://www.rustourismnews.com/2026/11/12/canon-and-payn-launch-hotel-technology-to-automate-cancellation-fee-collection/"
+       },
+       "total": 3,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "proptech",
+       "readiness": 70,
+       "relevance": 75,
+       "hype": 45,
+       "substance": 65,
+       "reason": "Wallet keys live in 500+ regional rooms; strong smart-building funding."
+      },
+      {
+       "category": "ai",
+       "readiness": 60,
+       "relevance": 95,
+       "hype": 90,
+       "substance": 60,
+       "reason": "Oracle AI assistant global; ChatGPT agents still US-only."
+      },
+      {
+       "category": "sustainability",
+       "readiness": 65,
+       "relevance": 70,
+       "hype": 45,
+       "substance": 60,
+       "reason": "Battery storage mature; this week's only evidence is company claims."
+      },
+      {
+       "category": "construction",
+       "readiness": 50,
+       "relevance": 30,
+       "hype": 30,
+       "substance": 45,
+       "reason": "No fresh evidence this week; mainly relevant to new openings."
+      },
+      {
+       "category": "mobility",
+       "readiness": 35,
+       "relevance": 60,
+       "hype": 70,
+       "substance": 30,
+       "reason": "Air taxi and passport-free airport items are promises, not services."
+      },
+      {
+       "category": "robotics",
+       "readiness": 30,
+       "relevance": 45,
+       "hype": 85,
+       "substance": 25,
+       "reason": "Humanoid demos staged or remotely controlled; golf drone delivery nearer."
+      },
+      {
+       "category": "retail",
+       "readiness": 70,
+       "relevance": 90,
+       "hype": 55,
+       "substance": 65,
+       "reason": "ChatGPT booking live at one hotel; wallet keys being deployed."
+      },
+      {
+       "category": "fintech",
+       "readiness": 55,
+       "relevance": 40,
+       "hype": 50,
+       "substance": 45,
+       "reason": "Fee-collection automation; tokenisation took about a quarter of MENA PropTech funding."
+      },
+      {
+       "category": "frontier",
+       "readiness": 10,
+       "relevance": 15,
+       "hype": 60,
+       "substance": 15,
+       "reason": "No evidence gathered this week."
+      },
+      {
+       "category": "work_edu",
+       "readiness": 50,
+       "relevance": 80,
+       "hype": 55,
+       "substance": 45,
+       "reason": "AI-run hotel operators emerging; AI reaches few guest-facing roles."
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 95
+     }
+    },
+    "education": {
+     "label": "Education",
+     "relevant_stories": 232,
+     "signals": {
+      "volume": {
+       "proptech": 34,
+       "ai": 69,
+       "sustainability": 8,
+       "construction": 5,
+       "mobility": 4,
+       "robotics": 7,
+       "retail": 6,
+       "fintech": 1,
+       "frontier": 6,
+       "work_edu": 92
+      },
+      "deals": {
+       "proptech": 1,
+       "ai": 9,
+       "sustainability": 1,
+       "construction": 0,
+       "mobility": 0,
+       "robotics": 0,
+       "retail": 0,
+       "fintech": 0,
+       "frontier": 0,
+       "work_edu": 2
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 34,
+       "deals": 1,
+       "avg_prev": 36.0,
+       "change_pct": -6
+      },
+      {
+       "category": "ai",
+       "volume": 69,
+       "deals": 9,
+       "avg_prev": 67.0,
+       "change_pct": 3
+      },
+      {
+       "category": "sustainability",
+       "volume": 8,
+       "deals": 1,
+       "avg_prev": 4.0,
+       "change_pct": 100
+      },
+      {
+       "category": "construction",
+       "volume": 5,
+       "deals": 0,
+       "avg_prev": 5.5,
+       "change_pct": -9
+      },
+      {
+       "category": "mobility",
+       "volume": 4,
+       "deals": 0,
+       "avg_prev": 4.0,
+       "change_pct": 0
+      },
+      {
+       "category": "robotics",
+       "volume": 7,
+       "deals": 0,
+       "avg_prev": 9.5,
+       "change_pct": -26
+      },
+      {
+       "category": "retail",
+       "volume": 6,
+       "deals": 0,
+       "avg_prev": 5.0,
+       "change_pct": 20
+      },
+      {
+       "category": "fintech",
+       "volume": 1,
+       "deals": 0,
+       "avg_prev": 3.0,
+       "change_pct": -67
+      },
+      {
+       "category": "frontier",
+       "volume": 6,
+       "deals": 0,
+       "avg_prev": 6.0,
+       "change_pct": 0
+      },
+      {
+       "category": "work_edu",
+       "volume": 92,
+       "deals": 2,
+       "avg_prev": 82.5,
+       "change_pct": 12
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "Dubai mandates student protection teams and risk tiers in every private school",
+     "takeaways": [
+      "Safeguarding became binding regulation: Dubai's KHDA framework and five-day absence reporting follow Abu Dhabi's cybersecurity rules and last week's UAE content-tightening, making this a three-week run.",
+      "Pushback on AI in classrooms is broadening beyond Google: California teachers seek a K-8 pause, Alpha's $75,000 AI school missed math targets, and UK Tories target screen-based exams.",
+      "Academic integrity pressure keeps building, with South Korea bracing for AI cheating at its entrance exam, while teachers say AI training still misses what they need."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Student safeguarding, cybersecurity and AI harms",
+       "status": "rising",
+       "evidence": "Dubai KHDA protection framework with risk levels and school teams, plus mandatory five-day absence reporting; follows Abu Dhabi cybersecurity rules."
+      },
+      {
+       "trend": "Screen limits and AI-in-classroom pushback",
+       "status": "rising",
+       "evidence": "California teachers urge three-year K-8 AI pause; Tories pledge to halt screen-based exams; Alpha AI school misses math targets."
+      },
+      {
+       "trend": "Academic integrity and AI-era assessment",
+       "status": "steady",
+       "evidence": "South Korea fears AI cheating at college entrance exam; continues last week's Dubai thesis ruling and smart-glasses cheating cases."
+      },
+      {
+       "trend": "Big Tech leverage and liability in school AI",
+       "status": "cooling",
+       "evidence": "Chicago parents protest Google's AI school policy (6 outlets), far below the 63-outlet coverage of earlier weeks."
+      },
+      {
+       "trend": "Teacher capacity and AI workload support",
+       "status": "steady",
+       "evidence": "Teachers say AI professional development misses practical needs; Abu Dhabi to train 250 Emiratis yearly for inclusive education roles."
+      }
+     ],
+     "posts": [
+      {
+       "id": "khdalaunchesdubaisstudentprotectionframe",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "KHDA",
+       "amount_usd_m": null,
+       "headline": "KHDA launches student protection framework for Dubai private schools",
+       "summary": "Dubai's new framework covers abuse, bullying, neglect and online safety, sets three risk levels and requires a protection team in every school, under a unified tracking system.",
+       "why_it_matters": "Aldar's schools should benchmark safeguarding teams and case tracking now, as Abu Dhabi regulators may follow Dubai's model.",
+       "source": "Emirates 24|7",
+       "url": "https://www.emirates247.com/uae/khda-launches-dubais-student-protection-framework-for-private-schools-three-risk-levels-and-a-protection-team-in-every-school/7766",
+       "published": "2026-11-13",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://api.emirates247.com/emirates247/uploads/images/2026/11/13/12133.webp"
+      },
+      {
+       "id": "dubaischoolsmustreportstudentsabsentforf",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "KHDA",
+       "amount_usd_m": null,
+       "headline": "Dubai schools must report students absent five consecutive days",
+       "summary": "New Dubai rules require schools to report students absent for five consecutive days, linking attendance to the wider safeguarding framework.",
+       "why_it_matters": "Automated attendance alerts across 27 schools would ease compliance if similar reporting reaches Abu Dhabi.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/education/dubai-schools-must-report-students-absent-for-five-consecutive-days-under-new-rules-1.500747112",
+       "published": "2026-11-14",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-14%2Fs2g3sy6w%2FGN?rect=0%2C0%2C427%2C224&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "abudhabitotrain250emiratisannuallyforinc",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Abu Dhabi government",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi to train 250 Emiratis annually for inclusive education roles",
+       "summary": "Abu Dhabi plans to train 250 Emiratis a year for inclusive education positions, expanding the local pipeline of special-needs support staff.",
+       "why_it_matters": "A new talent pool for inclusion roles that Aldar could recruit from or partner on placements.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-train-250-emiratis-annually-for-inclusive-education-roles-1.500743702",
+       "published": "2026-11-11",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Fco03zxdh%2FIMG8194.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "yangogrouplaunchesaiandroboticseducation",
+       "category": "robotics",
+       "type": "product",
+       "region": "GCC",
+       "company": "Yango Group",
+       "amount_usd_m": null,
+       "headline": "Yango Group launches AI and robotics education initiative for UAE schools",
+       "summary": "Yango Group has launched an AI and robotics education programme aimed at schools across the UAE.",
+       "why_it_matters": "A potential partner to enrich AI and robotics curriculum delivery under the national AI curriculum push.",
+       "source": "Gulf Today",
+       "url": "https://www.gulftoday.ae/lifestyle/2026/11/13/yango-group-launches-ai-and-robotics-education-initiative-for-schools-across-the-uae",
+       "published": "2026-11-13",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://www.gulftoday.ae/gulftoday/uploads/images/2026/11/13/1126512.webp"
+      },
+      {
+       "id": "remotelearningreinstatedinriyadh",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Riyadh schools",
+       "amount_usd_m": null,
+       "headline": "Riyadh reinstates remote learning",
+       "summary": "Schools in Riyadh moved back to remote learning, a story carried by 16 outlets.",
+       "why_it_matters": "A reminder to keep remote-learning platforms and continuity plans ready for sudden campus closures.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/world/gulf/saudi/remote-learning-reinstated-in-riyadh-1.500741717",
+       "published": "2026-11-09",
+       "coverage": 16,
+       "also_covered_by": [
+        "Time Out Riyadh",
+        "Al-Bawaba",
+        "Texas 2036"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-04-01%2Feuatdj44%2FRemote-learning?rect=0%2C0%2C6777%2C3558&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "destinationuaeforbritishschools",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "British schools",
+       "amount_usd_m": null,
+       "headline": "British schools increasingly target the UAE for expansion",
+       "summary": "Analysis looks at the UAE as a growing destination for British school brands setting up campuses.",
+       "why_it_matters": "More premium British competitors raise the bar on Aldar's British-curriculum offer and teacher recruitment.",
+       "source": "The Morning Context",
+       "url": "https://themorningcontext.com/business/destination-uae-for-british-schools",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "gessdubaispotlightsaiineducationfuturesk",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "GCC",
+       "company": "GESS Dubai",
+       "amount_usd_m": null,
+       "headline": "GESS Dubai spotlights AI in education and future skills",
+       "summary": "The GESS Dubai education show focused on AI in classrooms and future skills.",
+       "why_it_matters": "A ready forum to scout regional edtech vendors for AI pilots across Aldar schools.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c37a95g-gess-dubai-spotlights-education-future-skills",
+       "published": "2026-11-11",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "humainpartnerswithvuzonimmersiveaistream",
+       "category": "ai",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "HUMAIN",
+       "amount_usd_m": null,
+       "headline": "HUMAIN partners with VUZ on immersive AI streaming and learning platform",
+       "summary": "Saudi AI company HUMAIN is partnering with VUZ on an immersive AI-powered streaming and learning platform.",
+       "why_it_matters": "Signals Gulf AI champions moving into learning content, a possible source of Arabic immersive resources.",
+       "source": "Campaign Middle East",
+       "url": "https://campaignme.com/humain-partners-with-vuz-on-immersive-ai-streaming-and-learning-platform/",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://campaignme.com/wp-content/uploads/2026/11/From-left-Khaled-Zaatarah-Founder-and-Chief-Executive-Officer-of-VUZ-and-Tareq-Amin-Chief-Executive-Officer-of-HUMAIN.jpg"
+      },
+      {
+       "id": "wealthyparentspay75000foralphastwohourai",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "North America",
+       "company": "Alpha School",
+       "amount_usd_m": null,
+       "headline": "Half of Alpha's K-8 students missed math target in $75,000 AI school",
+       "summary": "Wealthy parents pay $75,000 for Alpha's two-hour AI school day, yet half of its K-8 students missed the math target.",
+       "why_it_matters": "Evidence that AI-first models need rigorous outcome tracking before Aldar markets AI-led learning to premium parents.",
+       "source": "Fortune",
+       "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
+       "published": "2026-11-14",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2262902677.jpg?resize=1200,600"
+      },
+      {
+       "id": "californiateachersurge3yearpauseonaiusei",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "North America",
+       "company": "California teachers",
+       "amount_usd_m": null,
+       "headline": "California teachers urge three-year pause on AI in K-8 schools",
+       "summary": "Teachers in California called for a three-year pause on AI use in K-8 classrooms, even as the state education department backs responsible use.",
+       "why_it_matters": "Parent and teacher scepticism may surface locally; Aldar needs a clear age-appropriate AI policy.",
+       "source": "Sacramento Bee",
+       "url": "https://www.sacbee.com/news/local/education/article318037321.html",
+       "published": "2026-11-12",
+       "coverage": 3,
+       "also_covered_by": [
+        "The Desert Sun",
+        "13WMAZ"
+       ]
+      },
+      {
+       "id": "chicagoparentsprotestgooglesaischoolpoli",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "North America",
+       "company": "Google",
+       "amount_usd_m": null,
+       "headline": "Chicago parents protest Google's AI school policy",
+       "summary": "Parents in Chicago protested Google's policy tying school Search access to AI use, extending the dispute tracked in prior weeks.",
+       "why_it_matters": "Dependence on Google Workspace leaves Aldar exposed to vendor policy shifts; review contract terms and alternatives.",
+       "source": "Axios",
+       "url": "https://www.axios.com/local/chicago/2026/11/09/google-wont-turn-off-artificial-intelligence-overview-on-school-search",
+       "published": "2026-11-09",
+       "coverage": 6,
+       "also_covered_by": [
+        "CBS News",
+        "LAist",
+        "Chicago Tribune"
+       ]
+      },
+      {
+       "id": "aicheatingfearsspooksouthkoreaaheadofhig",
+       "category": "ai",
+       "type": "trend",
+       "region": "Asia-Pacific",
+       "company": "South Korea",
+       "amount_usd_m": null,
+       "headline": "AI cheating fears grip South Korea ahead of college entrance exam",
+       "summary": "South Korea is bracing for AI-enabled cheating at its high-stakes college entrance exam, following earlier smart-glasses incidents.",
+       "why_it_matters": "Aldar exam halls need device and wearable controls for external and internal assessments.",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/business/2026/11/16/south-korea-ai-cheating-college-entrance-exam/dd5dd9ac-e191-11f1-a99e-b3e3805c6b8b_story.html",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "toriespledgetohaltscreenbasedschoolexams",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "Europe",
+       "company": "UK Conservatives",
+       "amount_usd_m": null,
+       "headline": "UK Tories pledge to halt screen-based school exams and cut coursework",
+       "summary": "The Conservatives pledged to stop screen-based school exams and reduce coursework, citing AI and integrity concerns.",
+       "why_it_matters": "Could reshape British-curriculum assessment Aldar's schools follow, favouring in-person, paper-based exams.",
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwr7gnkd7m04o",
+       "published": "2026-11-15",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b92b/live/47994770-e110-11f1-b3df-4961589d9b68.jpg"
+      },
+      {
+       "id": "teacherspinpointwhatsmissinginprofession",
+       "category": "work_edu",
+       "type": "trend",
+       "region": "North America",
+       "company": "Education Week",
+       "amount_usd_m": null,
+       "headline": "Teachers say AI professional development misses practical needs",
+       "summary": "Teachers identified gaps in AI professional development, reported by Education Week and seven outlets.",
+       "why_it_matters": "Aldar's teacher AI training should be hands-on and subject-specific to close the use gap.",
+       "source": "Education Week",
+       "url": "https://www.edweek.org/technology/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11",
+       "published": "2026-11-10",
+       "coverage": 7,
+       "also_covered_by": [
+        "Campus Security Today",
+        "GovTech",
+        "K-12 Dive"
+       ],
+       "image": "https://epe.brightspotcdn.com/dims4/default/8f43beb/2147483647/strip/true/crop/1720x1150+0+0/resize/942x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2Fee%2F9f%2F95f310e34070bfb202dda0a8f3e3%2F112026-ai-pd-edtech-sr-whats-missing.jpg"
+      },
+      {
+       "id": "hongkongprimaryschoolpupilswillstudyaiin",
+       "category": "ai",
+       "type": "trend",
+       "region": "Asia-Pacific",
+       "company": "Hong Kong Education Bureau",
+       "amount_usd_m": null,
+       "headline": "Hong Kong primary pupils to study AI in new technology subject",
+       "summary": "Hong Kong will teach AI to primary school pupils within a new technology subject.",
+       "why_it_matters": "Confirms early-years AI curricula are going mainstream, mirroring the UAE's national AI curriculum Aldar must deliver.",
+       "source": "South China Morning Post",
+       "url": "https://www.scmp.com/posties/kids/eye-news/article/3373922/hong-kong-primary-school-pupils-will-study-ai-new-technology-subject",
+       "published": "2026-11-15",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "romanianedtechcompanykinderpediaraiseseu",
+       "category": "work_edu",
+       "type": "investment",
+       "region": "Europe",
+       "company": "Kinderpedia",
+       "amount_usd_m": null,
+       "headline": "Romanian edtech Kinderpedia raises EUR 2.7 million for international expansion",
+       "summary": "Kinderpedia, a school management and parent communication edtech, raised EUR 2.7 million to expand internationally.",
+       "why_it_matters": "Expanding school-parent platforms offer options for unifying communication across Aldar's 27 schools.",
+       "source": "Business Review",
+       "url": "https://business-review.eu/investments/romanian-edtech-company-kinderpedia-raises-eur-2-7-million-to-accelerate-international-expansion-303046",
+       "published": "2026-11-11",
+       "coverage": 4,
+       "also_covered_by": [
+        "Dealroom",
+        "Romania Insider",
+        "The Diplomat Bucharest"
+       ],
+       "image": "https://business-review.eu/wp-content/uploads/2026/11/kinderpedia.png"
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Press (CNBC, Ars Technica, Engadget, Bloomberg, WSJ, Chalkbeat)",
+       "date": "2026-11-03",
+       "title": "AI in the learning era",
+       "category": "ai",
+       "views_reported": "Not verified",
+       "views_source": "No dated source gives a figure",
+       "what_shows": "Guided Learning, a step-by-step tutor, is now available worldwide in Google Classroom. Search, Gemini and related tools are off by default for K-12 students until admins enable them; disabling AI also disables student Search.",
+       "what_behind": "Google's own announcement. Learning gains (0.258 SD in maths; 2.8 points over web tools) come from Google research, not independent studies. Requires Education Plus or AI Pro for Education add-on. Wider rollout starts 19 November.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "yes",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "real",
+       "fit": "High",
+       "aldar_fit_area": "IT admin console settings, Teaching & Learning, UAE compulsory K-12 AI curriculum, ADEK AI framework",
+       "action": "Act",
+       "leadership_line": "Google has turned student AI off by default and handed schools the switch, so we're deciding our policy and piloting the tutoring mode first.",
+       "assessed_from": "Google blog and secondary press/roundup coverage",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Google blog",
+         "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-2026/"
+        },
+        {
+         "label": "Unite.ai",
+         "url": "https://www.unite.ai/google-expands-guided-learning-and-plans-opt-in-k-12-ai-access/"
+        },
+        {
+         "label": "Runtimewire",
+         "url": "https://runtimewire.com/article/google-search-gemini-k12-schools-opt-in-guided-learning"
+        },
+        {
+         "label": "Tech-Insider",
+         "url": "https://tech-insider.org/google-student-search-gemini-off-by-default-schools-opt-in-2026/"
+        }
+       ]
+      },
+      {
+       "platform": "Press (CNBC, GSMArena) and X",
+       "date": "2026-11-13",
+       "title": "Introducing ChatGPT Wallet",
+       "category": "fintech",
+       "views_reported": "Not verified",
+       "views_source": "No source gives a figure",
+       "what_shows": "OpenAI's AI agents can buy things using a stand-in card number, with each purchase approved by Face ID or fingerprint.",
+       "what_behind": "OpenAI announcement, reported by CNBC. US ChatGPT Pro subscribers 18+ with US cards only. Some sites, reportedly Amazon, block agents. Spending limits are still only a promise.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "yes",
+        "deployed": "no",
+        "scaled": "no",
+        "gcc": "no"
+       },
+       "verdict": "watch",
+       "fit": "Low",
+       "aldar_fit_area": "Future school fee, uniform and book payments; parent payment portal readiness for agents",
+       "action": "Watch",
+       "leadership_line": "It's US-only and early, but it suggests parents' AI assistants may one day pay school bills, so our payment systems should eventually be ready.",
+       "assessed_from": "OpenAI announcement via CNBC and AI news roundups",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "promptblueprints (Grok-assisted roundup)",
+         "url": "https://promptblueprints.tech/news-article/ai-news-november-14-2026/"
+        }
+       ]
+      },
+      {
+       "platform": "Newsletters (Rio Rundown, Deep Gains, promptblueprints)",
+       "date": "2026-11-13",
+       "title": "OpenAI Disbands Robotics Team",
+       "category": "robotics",
+       "views_reported": "Not verified",
+       "views_source": "No source gives a figure",
+       "what_shows": "Reports say OpenAI closed its standalone robotics team, betting its language models will become the 'brains' for robots made by others.",
+       "what_behind": "Secondary newsletter reports only; OpenAI's own statement not read. A strategy signal, not a product.",
+       "checks": {
+        "available": "no",
+        "corroborated": "yes",
+        "deployed": "no",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "watch",
+       "fit": "Low",
+       "aldar_fit_area": "Context for robotics teaching programmes; not a campus investment case",
+       "action": "Ignore",
+       "leadership_line": "Even OpenAI isn't building robots itself right now, so for us robotics stays a teaching topic, not a campus investment.",
+       "assessed_from": "Secondary newsletter reports",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Rio Rundown",
+         "url": "https://riorundown.substack.com/p/ai-news-nov-14-2026-local-ai-ecosystem"
+        },
+        {
+         "label": "Deep Gains brief",
+         "url": "https://deepgains.substack.com/p/morning-brief-saturday-november-14-aef"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Shackleton AI",
+       "category": "construction",
+       "what": "AI agents automating construction paperwork and admin; $5M seed from Brick & Mortar, Correlation, Trust and Battery Ventures.",
+       "scores": {
+        "funding": 2,
+        "customers": 0,
+        "scale": 0,
+        "partners": 2,
+        "gcc": 0
+       },
+       "why": "Could cut admin on new school builds and campus expansions.",
+       "source": {
+        "label": "Parsers funding roundup, 10 November",
+        "url": "https://parsers.substack.com/p/funding-rounds-report-weekly-of-november-99c"
+       },
+       "total": 4,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Vensum Power",
+       "category": "sustainability",
+       "what": "Software-defined power conversion reducing electricity losses in buildings; $10.06M Series A.",
+       "scores": {
+        "funding": 3,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Could lower energy costs on air-conditioned campuses, against the regional LEED Platinum school benchmark.",
+       "source": {
+        "label": "Parsers funding roundup",
+        "url": "https://parsers.substack.com/p/funding-rounds-report-weekly-of-november-99c"
+       },
+       "total": 4,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Ottonomy IO",
+       "category": "robotics",
+       "what": "Self-driving indoor and outdoor delivery robots; raised $4.2M.",
+       "scores": {
+        "funding": 2,
+        "customers": 0,
+        "scale": 0,
+        "partners": 0,
+        "gcc": 0
+       },
+       "why": "Possible campus logistics pilot for mail, supplies, canteen; unproven in schools.",
+       "source": {
+        "label": "Parsers funding roundup",
+        "url": "https://parsers.substack.com/p/funding-rounds-report-weekly-of-november-99c"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Shikho",
+       "category": "work_edu",
+       "what": "Bangladeshi exam-prep app moving to selling curriculum, assessment and AI tools to schools; raised about $702K.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Model for turning a student app into a school product; Bangladeshi curriculum fits us poorly.",
+       "source": {
+        "label": "Dealroom, 7 November",
+        "url": "https://dealroom.co/news/170465-bangladesh-s-shikho-raises-702k-to-push-into-enterprise-education/"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "ai",
+       "readiness": 70,
+       "relevance": 95,
+       "hype": 90,
+       "substance": 50,
+       "reason": "Vendor tools available; UAE mandates AI teaching; evidence mostly vendor-sourced."
+      },
+      {
+       "category": "work_edu",
+       "readiness": 65,
+       "relevance": 100,
+       "hype": 75,
+       "substance": 55,
+       "reason": "UAE mandate, EU AI literacy certificate, steady smaller edtech funding."
+      },
+      {
+       "category": "proptech",
+       "readiness": 60,
+       "relevance": 75,
+       "hype": 40,
+       "substance": 60,
+       "reason": "Networked air-quality and lighting systems already running in schools."
+      },
+      {
+       "category": "sustainability",
+       "readiness": 70,
+       "relevance": 70,
+       "hype": 30,
+       "substance": 70,
+       "reason": "LEED Platinum proven on Abu Dhabi campus; savings measurable."
+      },
+      {
+       "category": "construction",
+       "readiness": 45,
+       "relevance": 45,
+       "hype": 35,
+       "substance": 40,
+       "reason": "Mostly seed-stage software; matters mainly for new builds."
+      },
+      {
+       "category": "mobility",
+       "readiness": 50,
+       "relevance": 55,
+       "hype": 30,
+       "substance": 30,
+       "reason": "Moving 36,000 students matters; no evidence gathered this week."
+      },
+      {
+       "category": "retail",
+       "readiness": 55,
+       "relevance": 50,
+       "hype": 35,
+       "substance": 40,
+       "reason": "Parent communication tools emerging; evidence thin."
+      },
+      {
+       "category": "fintech",
+       "readiness": 30,
+       "relevance": 35,
+       "hype": 70,
+       "substance": 35,
+       "reason": "Agent payments US-only and early; Anthropic IPO drives attention."
+      },
+      {
+       "category": "robotics",
+       "readiness": 25,
+       "relevance": 40,
+       "hype": 65,
+       "substance": 30,
+       "reason": "Funding favours warehouse robots; OpenAI closed robotics team."
+      },
+      {
+       "category": "frontier",
+       "readiness": 5,
+       "relevance": 10,
+       "hype": 60,
+       "substance": 20,
+       "reason": "World-model demos and science models; nothing school-ready."
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 90
+     }
+    },
+    "investments": {
+     "label": "Investments",
+     "relevant_stories": 325,
+     "signals": {
+      "volume": {
+       "proptech": 103,
+       "ai": 60,
+       "sustainability": 15,
+       "construction": 6,
+       "mobility": 6,
+       "robotics": 13,
+       "retail": 79,
+       "fintech": 13,
+       "frontier": 11,
+       "work_edu": 19
+      },
+      "deals": {
+       "proptech": 6,
+       "ai": 8,
+       "sustainability": 1,
+       "construction": 0,
+       "mobility": 0,
+       "robotics": 1,
+       "retail": 2,
+       "fintech": 1,
+       "frontier": 0,
+       "work_edu": 0
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 103,
+       "deals": 6,
+       "avg_prev": 86.5,
+       "change_pct": 19
+      },
+      {
+       "category": "ai",
+       "volume": 60,
+       "deals": 8,
+       "avg_prev": 70.0,
+       "change_pct": -14
+      },
+      {
+       "category": "sustainability",
+       "volume": 15,
+       "deals": 1,
+       "avg_prev": 15.0,
+       "change_pct": 0
+      },
+      {
+       "category": "construction",
+       "volume": 6,
+       "deals": 0,
+       "avg_prev": 8.0,
+       "change_pct": -25
+      },
+      {
+       "category": "mobility",
+       "volume": 6,
+       "deals": 0,
+       "avg_prev": 7.5,
+       "change_pct": -20
+      },
+      {
+       "category": "robotics",
+       "volume": 13,
+       "deals": 1,
+       "avg_prev": 15.5,
+       "change_pct": -16
+      },
+      {
+       "category": "retail",
+       "volume": 79,
+       "deals": 2,
+       "avg_prev": 78.0,
+       "change_pct": 1
+      },
+      {
+       "category": "fintech",
+       "volume": 13,
+       "deals": 1,
+       "avg_prev": 15.5,
+       "change_pct": -16
+      },
+      {
+       "category": "frontier",
+       "volume": 11,
+       "deals": 0,
+       "avg_prev": 6.0,
+       "change_pct": 83
+      },
+      {
+       "category": "work_edu",
+       "volume": 19,
+       "deals": 0,
+       "avg_prev": 28.5,
+       "change_pct": -33
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "Dubai industrial leases jump 25.7% as warehouse occupancy nears full",
+     "takeaways": [
+      "UAE logistics demand is still outrunning supply: JLL reports new Dubai industrial leases up 25.7% with occupancy near full, and Iron Mountain opened its first UAE facility, extending three weeks of logistics momentum.",
+      "Global capital keeps building Gulf channels: Blackstone opened a DIFC private wealth office and Dubai's DIP rose on the UAE's first IPO since the war, following last week's Brookfield–Lunate developer and tokenisation licence.",
+      "Landlord operations are becoming a technology agenda: AI tenant-service tools, the first SPIRE DIAMOND smart-building rating, cyber risk to building refrigeration and Dubai's split rent payments all point to digitised asset management."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Institutional capital into GCC industrial, logistics and cold chain",
+       "status": "rising",
+       "evidence": "JLL: Dubai industrial leases up 25.7%, occupancy near full; Iron Mountain opens first UAE logistics site; GXO scales humanoid robots in warehouses."
+      },
+      {
+       "trend": "GCC real estate capital platforms and tokenisation",
+       "status": "rising",
+       "evidence": "Blackstone courts Dubai's $1 trillion wealth market via DIFC office; DIP gains up to 6% in the UAE's first IPO since the war."
+      },
+      {
+       "trend": "Gulf sovereign AI and data-centre build-out",
+       "status": "steady",
+       "evidence": "HUMAIN secures $666.7M Saudi AI infrastructure financing; Abu Dhabi data-centre operators coordinate on AI demand; AI news volume down 14%."
+      },
+      {
+       "trend": "Physical retail tech versus AI-led commerce",
+       "status": "steady",
+       "evidence": "Apple concept store at Abu Dhabi Mall, Sharjah's largest 3D screen, experience-led mall outlook, AGIBOT store trial; retail volume flat at 79."
+      },
+      {
+       "trend": "AI and smart systems in landlord operations",
+       "status": "new",
+       "evidence": "AI handling UAE tenant service demands, Al Shera'a's SPIRE DIAMOND rating, refrigeration cyber warnings; PropTech volume up 19% to 103 stories."
+      }
+     ],
+     "posts": [
+      {
+       "id": "uaewarehousedemandsurgesnewindustriallea",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "JLL",
+       "amount_usd_m": null,
+       "headline": "Dubai new industrial leases up 25.7% as warehouse occupancy nears full, says JLL",
+       "summary": "JLL reports a 25.7% rise in new industrial leases in Dubai, with warehouse occupancy approaching full capacity.",
+       "why_it_matters": "Tight UAE warehouse supply supports rental growth and the case for accelerating Aldar's industrial and logistics pipeline.",
+       "source": "Emirates 24|7",
+       "url": "https://www.emirates247.com/business/uae-warehouse-demand-surges-new-industrial-leases-in-dubai-up-257-as-occupancy-nears-full-says-jll/7692",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://api.emirates247.com/emirates247/uploads/images/2026/11/12/12033.webp"
+      },
+      {
+       "id": "dubaisouthopensironmountainsfirstuaelogi",
+       "category": "proptech",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "Iron Mountain",
+       "amount_usd_m": null,
+       "headline": "Iron Mountain opens its first UAE logistics facility at Dubai South",
+       "summary": "Dubai South has opened Iron Mountain's first logistics facility in the UAE, adding a global records and storage operator to the emirate's logistics cluster.",
+       "why_it_matters": "Global occupants entering UAE logistics widen the tenant pool Aldar can target for Abu Dhabi industrial assets.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c363dd3-dubai-south-opens-iron-mountain%E2%80%99s-first-uae",
+       "published": "2026-11-09",
+       "coverage": 2,
+       "also_covered_by": [
+        "https://www.facilitiesmanagement-now.com/"
+       ]
+      },
+      {
+       "id": "blackstonecourtsdubaisrichinracetotap1tr",
+       "category": "fintech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Blackstone",
+       "amount_usd_m": null,
+       "headline": "Blackstone courts Dubai's wealthy in race to tap $1 trillion market",
+       "summary": "Blackstone is targeting Gulf private wealth, opening a private wealth office in DIFC to reach the region's richest investors.",
+       "why_it_matters": "Global managers competing for Gulf private capital raise the bar for Aldar's own co-investment and fund-raising offers.",
+       "source": "Bloomberg.com",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-12/blackstone-courts-dubai-s-rich-in-race-to-tap-1-trillion-market",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "dubaisdiprisesasmuchas6inuaesfirstiposin",
+       "category": "fintech",
+       "type": "investment",
+       "region": "GCC",
+       "company": "Dubai Investments Park (DIP)",
+       "amount_usd_m": null,
+       "headline": "Dubai's DIP rises as much as 6% in UAE's first IPO since the war",
+       "summary": "Dubai Investments Park listed in the UAE's first IPO since the war, with shares rising as much as 6% on debut.",
+       "why_it_matters": "A reopened listing window signals investor appetite for income-producing real estate platforms like Aldar Investment's.",
+       "source": "Bloomberg.com",
+       "url": "https://www.bloomberg.com/news/articles/2026-11-11/dubai-s-dip-rises-as-much-as-6-after-uae-s-first-post-war-ipo",
+       "published": "2026-11-09",
+       "coverage": 18,
+       "also_covered_by": [
+        "CNBC",
+        "TechTarget",
+        "AI Magazine"
+       ]
+      },
+      {
+       "id": "dubaitenantscannowsplitrentpaymentsintos",
+       "category": "fintech",
+       "type": "product",
+       "region": "GCC",
+       "company": "Dubai rent instalment scheme",
+       "amount_usd_m": null,
+       "headline": "Dubai tenants can now split rent into smaller instalments under new scheme",
+       "summary": "A new scheme lets Dubai tenants pay rent in smaller instalments instead of a few large cheques.",
+       "why_it_matters": "Flexible rent payments may become a tenant expectation, so Aldar's residential leasing should assess similar offers and collection risk.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/business/property/dubai-tenants-can-now-split-rent-payments-into-smaller-instalments-under-new-scheme-1.500742452",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-10-19%2F2xai8gx2%2Fnewsml_afp_com_20261019T150101Z_doc_d3qr77g.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "aihelpsuaelandlordsmanagerisingtenantser",
+       "category": "ai",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE landlords",
+       "amount_usd_m": null,
+       "headline": "UAE landlords turn to AI to manage rising tenant service demands",
+       "summary": "UAE landlords are using AI tools to handle growing volumes of tenant service requests across their portfolios.",
+       "why_it_matters": "AI service desks could cut response times and cost across Aldar's residential and office tenant base.",
+       "source": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/business/ai-helps-uae-landlords-manage-rising-tenant-service-demands",
+       "published": "2026-11-09",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-10-14/y2brkjrz/Dubai-skyline-9.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,2192,1461"
+      },
+      {
+       "id": "alsheraabecomesworldsfirstbuildingtoachi",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Al Shera'a (DEWA)",
+       "amount_usd_m": null,
+       "headline": "Dubai's Al Shera'a is first building worldwide to earn SPIRE DIAMOND smart rating",
+       "summary": "Al Shera'a has become the world's first building to achieve the SPIRE DIAMOND rating for smart buildings.",
+       "why_it_matters": "Smart-building certifications are setting a local benchmark that Aldar's premium offices may need to match for top tenants.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c37a8qz-shera%25E2%2580%2599a-becomes-world%25E2%2580%2599s-first-building-achieve",
+       "published": "2026-11-10",
+       "coverage": 7,
+       "also_covered_by": [
+        "semivision",
+        "PR Newswire",
+        "Head Topics"
+       ]
+      },
+      {
+       "id": "uaesupermarketswarnedovercyberattackrisk",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE supermarkets",
+       "amount_usd_m": null,
+       "headline": "UAE supermarkets warned of cyberattack risk to refrigeration systems",
+       "summary": "UAE supermarkets have been warned that connected refrigeration systems are vulnerable to cyberattacks.",
+       "why_it_matters": "Connected building systems in Aldar's malls and cold-chain assets need operational-technology cyber controls, not just IT security.",
+       "source": "Gulf Business",
+       "url": "https://gulfbusiness.com/en/2026/interviews-2/uae-supermarkets-warned-over-cyberattack-risks-to-refrigeration-systems/",
+       "published": "2026-11-09",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "experienceledretailtoshapeuaemallsectori",
+       "category": "retail",
+       "type": "trend",
+       "region": "GCC",
+       "company": "UAE mall sector",
+       "amount_usd_m": null,
+       "headline": "Experience-led retail set to shape UAE mall sector in 2027",
+       "summary": "Industry analysis expects experience-led concepts to drive the UAE mall sector in 2027.",
+       "why_it_matters": "Aldar's malls should weight leasing mix and capex toward experiential tenants to protect footfall and rents.",
+       "source": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/business/experience-led-retail-to-shape-uae-mall-sector-in-2027",
+       "published": "2026-11-11",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-11/jyv4zp7g/Arabian-center.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,1280,853"
+      },
+      {
+       "id": "relocatedistylestorebringsappleslatestre",
+       "category": "retail",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "iSTYLE / Apple",
+       "amount_usd_m": null,
+       "headline": "Relocated iSTYLE store brings Apple's latest retail concept to Abu Dhabi Mall",
+       "summary": "iSTYLE has relocated its Abu Dhabi Mall store and introduced Apple's newest retail concept.",
+       "why_it_matters": "Brands upgrading flagship formats in competing Abu Dhabi malls raise expectations for Aldar's own anchor offerings.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/business/corporate-news/relocated-istyle-store-brings-apples-latest-retail-concept-to-abu-dhabi-mall-1.500744757",
+       "published": "2026-11-09",
+       "coverage": 5,
+       "also_covered_by": [
+        "The Business Journals",
+        "Al-Bawaba",
+        "Markets Media"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-12%2F5cye5as0%2FAbu-Dhabi-Mall-Opening-Ribbon-Cutting.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "06mallbyalefgroupintroducessharjahsfirst",
+       "category": "retail",
+       "type": "product",
+       "region": "GCC",
+       "company": "Alef Group / CITIX MENA",
+       "amount_usd_m": null,
+       "headline": "Sharjah's 06 Mall installs emirate's first and largest 3D advertising screen",
+       "summary": "Alef Group's 06 Mall has introduced Sharjah's first and largest 3D advertising screen with CITIX MENA.",
+       "why_it_matters": "Digital out-of-home media is a non-rent income stream Aldar's malls could expand.",
+       "source": "Zawya",
+       "url": "https://www.zawya.com/en/press-release/companies-news/06-mall-by-alef-group-introduces-sharjahs-first-and-largest-3d-advertising-screen-with-citix-mena-2278113",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.zawya.com/prod/images/gm_preview/ce0f3d820f08-citiximage.jpeg"
+      },
+      {
+       "id": "humaininfraagree6667mfinancingforsaudiai",
+       "category": "ai",
+       "type": "investment",
+       "region": "GCC",
+       "company": "HUMAIN / Infra",
+       "amount_usd_m": 666.7,
+       "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+       "summary": "Saudi AI company HUMAIN and Infra have agreed $666.7 million of financing to build AI infrastructure in the Kingdom.",
+       "why_it_matters": "Gulf AI infrastructure spending competes for power and land, creating data-centre-adjacent demand for industrial landlords.",
+       "source": "Forbes Middle East",
+       "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+       "published": "2026-11-09",
+       "coverage": 9,
+       "also_covered_by": [
+        "ASHARQ AL-AWSAT English",
+        "Arabian Business",
+        "TechAfrica News"
+       ],
+       "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+      },
+      {
+       "id": "abudhabidatacentreleadersunitetomeetsoar",
+       "category": "ai",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Abu Dhabi data centre operators",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi data centre leaders unite to meet soaring AI demand",
+       "summary": "Abu Dhabi's data-centre operators are coordinating to meet fast-rising AI compute demand in the emirate.",
+       "why_it_matters": "Local data-centre demand is a potential new asset class or tenant base for Aldar's industrial land holdings.",
+       "source": "Khaleej Times",
+       "url": "https://www.khaleejtimes.com/business/abu-dhabi-data-centre-leaders-unite-to-meet-soaring-ai-demand",
+       "published": "2026-11-12",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-12/e84nvfn2/DCW-2.jpg.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,600,400"
+      },
+      {
+       "id": "gxoandapptronikexpandpartnershiptoscaleh",
+       "category": "robotics",
+       "type": "deployment",
+       "region": "Global",
+       "company": "GXO / Apptronik",
+       "amount_usd_m": null,
+       "headline": "GXO and Apptronik expand partnership to scale humanoid robots in warehouses",
+       "summary": "Logistics operator GXO is expanding its partnership with Apptronik to deploy humanoid robots at greater scale.",
+       "why_it_matters": "Robot-ready warehouse specs (power, floors, connectivity) may soon matter to Aldar's logistics tenants.",
+       "source": "GlobeNewswire",
+       "url": "https://www.globenewswire.com/news-release/2026/11/12/3401413/0/en/gxo-and-apptronik-expand-partnership-to-scale-humanoid-deployment.html",
+       "published": "2026-11-12",
+       "coverage": 2,
+       "also_covered_by": [
+        "Pluang"
+       ]
+      },
+      {
+       "id": "sixagibotg2robotscomplete1730tasksin24ho",
+       "category": "robotics",
+       "type": "deployment",
+       "region": "China",
+       "company": "AGIBOT",
+       "amount_usd_m": null,
+       "headline": "Six AGIBOT G2 robots complete 1,730 tasks in 24-hour Shanghai store trial",
+       "summary": "Six AGIBOT G2 humanoids performed 1,730 tasks in a working convenience store over 24 hours; four of six passed the performance assessment.",
+       "why_it_matters": "Store robotics remains uneven but advancing; Aldar's mall operators can watch for staffing-light retail formats.",
+       "source": "The Robot Report",
+       "url": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/",
+       "published": "2026-11-12",
+       "coverage": 2,
+       "also_covered_by": [
+        "Unite.AI"
+       ],
+       "image": "https://www.therobotreport.com/wp-content/uploads/2026/11/agilink-hero.jpg"
+      },
+      {
+       "id": "ringknownforitsdoorbellcameraslaunchesah",
+       "category": "robotics",
+       "type": "product",
+       "region": "Global",
+       "company": "Ring (Amazon)",
+       "amount_usd_m": null,
+       "headline": "Ring launches a home security drone and an enterprise security patrol robot",
+       "summary": "Amazon's Ring has launched a home security drone and an enterprise security robot for patrol work.",
+       "why_it_matters": "Off-the-shelf patrol robots could lower security costs across Aldar's malls, offices and logistics parks.",
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/10/ring-known-for-its-doorbell-cameras-launches-a-home-security-drone-and-an-enterprise-security-robot/",
+       "published": "2026-11-10",
+       "coverage": 6,
+       "also_covered_by": [
+        "Facilities Dive",
+        "Beinsure",
+        "The American Bazaar"
+       ],
+       "image": "https://techcrunch.com/wp-content/uploads/2026/11/Ring-drone.jpg?resize=1200,1200"
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Press and AI newsletters",
+       "date": "13 Nov 2026",
+       "title": "OpenAI launches ChatGPT Wallet: AI agents that shop and pay for you",
+       "category": "retail",
+       "views_reported": "Not verified",
+       "views_source": "No views or sign-up figure in sources",
+       "what_shows": "OpenAI's agents can find products, fill a basket and check out, built with Amex, Mastercard and Visa using payment tokens. Each purchase needs Face ID or fingerprint. Limited to some US Pro subscribers with US cards.",
+       "what_behind": "OpenAI calls it a limited test; spending limits are only plans. Agent uptake is low elsewhere: DoorDash reports several hundred agent orders, Uber almost none. Amazon blocks AI agents.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "no",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "watch",
+       "fit": "Medium",
+       "aldar_fit_area": "Retail malls: tenant sales, turnover-rent visibility, digital and loyalty journeys",
+       "action": "Watch",
+       "leadership_line": "It's a small US-only test of AI agents buying for shoppers; we're tracking how it could shift sales from our malls, but nothing to deploy in the UAE yet.",
+       "assessed_from": "TechCrunch and one newsletter; no independent testing",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "TechCrunch",
+         "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
+        },
+        {
+         "label": "Mind and Machine Weekly",
+         "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-15-november"
+        }
+       ]
+      },
+      {
+       "platform": "Press and AI newsletters",
+       "date": "10–12 Nov 2026",
+       "title": "Google opens Gemini 4 Carbon to paying users and adds cheaper Hydrogen model",
+       "category": "ai",
+       "views_reported": "Not verified",
+       "views_source": "No reach figure in sources",
+       "what_shows": "Carbon, first released to cyber defenders on 28 Oct, is now open to paying developers, businesses and AI Ultra subscribers, aimed at long multi-step work. Hydrogen is faster, cheaper and free via the Gemini app and Search.",
+       "what_behind": "Performance claims come from Google's own blog; no independent benchmarks found. Same week, Anthropic released Claude Fable 5.2 and a private beta of self-hosted agents. Note: the researcher is an Anthropic model.",
+       "checks": {
+        "available": "yes",
+        "corroborated": "unknown",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "real",
+       "fit": "Medium",
+       "aldar_fit_area": "Lease abstraction, tenant service desks, asset-performance analytics, IT and cyber",
+       "action": "Watch",
+       "leadership_line": "The big AI labs released stronger and cheaper models again this week; we test them against our own leasing and tenant-service tasks before changing anything.",
+       "assessed_from": "Company blog and newsletter summaries",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "Mind and Machine Weekly",
+         "url": "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-15-november"
+        },
+        {
+         "label": "IT Cares AI news",
+         "url": "https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Supa",
+       "category": "proptech",
+       "what": "UK firm buying residential block-management companies and running them on its own AI admin-automation platform.",
+       "scores": {
+        "funding": 3,
+        "customers": 0,
+        "scale": 0,
+        "partners": 2,
+        "gcc": 0
+       },
+       "why": "Its buy-then-automate model benchmarks our residential leasing and community-management costs and service levels.",
+       "source": {
+        "label": "PropTech Connect",
+        "url": "https://proptechconnect.com/supa-raises-21m-in-seed-funding-to-transform-uk-residential-block-management/"
+       },
+       "total": 5,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Professional.me",
+       "category": "work_edu",
+       "what": "AI recruiter listed as a UAE startup; raised $3.1M seed.",
+       "scores": {
+        "funding": 2,
+        "customers": 0,
+        "scale": 0,
+        "partners": 0,
+        "gcc": 3
+       },
+       "why": "Local option for hiring leasing and facilities roles, possibly an office tenant; headquarters unconfirmed.",
+       "source": {
+        "label": "Mean CEO UAE roundup",
+        "url": "https://blog.mean.ceo/startups-united-arab-emirates-news-november-2026/"
+       },
+       "total": 5,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Embodied AI",
+       "category": "robotics",
+       "what": "Swiss maker of AIR, a wheeled humanoid robot; claims 98% cable-handling reliability and unnamed manufacturer contracts.",
+       "scores": {
+        "funding": 0,
+        "customers": 0,
+        "scale": 1,
+        "partners": 0,
+        "gcc": 0
+       },
+       "why": "Practical design to watch for industrial and logistics tenants; all figures are company claims.",
+       "source": {
+        "label": "Market News Monday",
+        "url": "https://hervecuviliez.substack.com/p/market-news-monday-16-november-2026"
+       },
+       "total": 1,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "proptech",
+       "readiness": 60,
+       "relevance": 90,
+       "hype": 55,
+       "substance": 55,
+       "reason": "Funded operators like Supa; landlords adopting AI."
+      },
+      {
+       "category": "ai",
+       "readiness": 65,
+       "relevance": 80,
+       "hype": 90,
+       "substance": 60,
+       "reason": "Strong model releases, but AI agent uptake low so far."
+      },
+      {
+       "category": "sustainability",
+       "readiness": 60,
+       "relevance": 75,
+       "hype": 40,
+       "substance": 50,
+       "reason": "Low confidence; not researched this week."
+      },
+      {
+       "category": "construction",
+       "readiness": 40,
+       "relevance": 45,
+       "hype": 45,
+       "substance": 40,
+       "reason": "One large data-centre round; we're mainly an operator."
+      },
+      {
+       "category": "mobility",
+       "readiness": 35,
+       "relevance": 40,
+       "hype": 50,
+       "substance": 30,
+       "reason": "Low confidence; not researched this week."
+      },
+      {
+       "category": "robotics",
+       "readiness": 30,
+       "relevance": 55,
+       "hype": 80,
+       "substance": 35,
+       "reason": "Mostly trials and company claims; safety standards still forming."
+      },
+      {
+       "category": "retail",
+       "readiness": 55,
+       "relevance": 85,
+       "hype": 70,
+       "substance": 45,
+       "reason": "Agentic shopping early; our malls directly exposed."
+      },
+      {
+       "category": "fintech",
+       "readiness": 50,
+       "relevance": 70,
+       "hype": 55,
+       "substance": 50,
+       "reason": "Tokenised agent payments, rent instalments, Arada-Alya MoU."
+      },
+      {
+       "category": "frontier",
+       "readiness": 10,
+       "relevance": 15,
+       "hype": 75,
+       "substance": 40,
+       "reason": "Space launch news; no link to our business."
+      },
+      {
+       "category": "work_edu",
+       "readiness": 50,
+       "relevance": 45,
+       "hype": 40,
+       "substance": 35,
+       "reason": "EU binding AI sandbox rules; little else."
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 86
+     }
+    },
+    "infrastructure": {
+     "label": "Infrastructure",
+     "relevant_stories": 210,
+     "signals": {
+      "volume": {
+       "proptech": 70,
+       "ai": 39,
+       "sustainability": 21,
+       "construction": 19,
+       "mobility": 20,
+       "robotics": 12,
+       "retail": 11,
+       "fintech": 7,
+       "frontier": 7,
+       "work_edu": 4
+      },
+      "deals": {
+       "proptech": 3,
+       "ai": 6,
+       "sustainability": 0,
+       "construction": 1,
+       "mobility": 1,
+       "robotics": 1,
+       "retail": 0,
+       "fintech": 1,
+       "frontier": 0,
+       "work_edu": 0
+      }
+     },
+     "momentum": [
+      {
+       "category": "proptech",
+       "volume": 70,
+       "deals": 3,
+       "avg_prev": 75.0,
+       "change_pct": -7
+      },
+      {
+       "category": "ai",
+       "volume": 39,
+       "deals": 6,
+       "avg_prev": 49.5,
+       "change_pct": -21
+      },
+      {
+       "category": "sustainability",
+       "volume": 21,
+       "deals": 0,
+       "avg_prev": 18.0,
+       "change_pct": 17
+      },
+      {
+       "category": "construction",
+       "volume": 19,
+       "deals": 1,
+       "avg_prev": 17.5,
+       "change_pct": 9
+      },
+      {
+       "category": "mobility",
+       "volume": 20,
+       "deals": 1,
+       "avg_prev": 28.5,
+       "change_pct": -30
+      },
+      {
+       "category": "robotics",
+       "volume": 12,
+       "deals": 1,
+       "avg_prev": 11.0,
+       "change_pct": 9
+      },
+      {
+       "category": "retail",
+       "volume": 11,
+       "deals": 0,
+       "avg_prev": 6.5,
+       "change_pct": 69
+      },
+      {
+       "category": "fintech",
+       "volume": 7,
+       "deals": 1,
+       "avg_prev": 6.0,
+       "change_pct": 17
+      },
+      {
+       "category": "frontier",
+       "volume": 7,
+       "deals": 0,
+       "avg_prev": 6.0,
+       "change_pct": 17
+      },
+      {
+       "category": "work_edu",
+       "volume": 4,
+       "deals": 0,
+       "avg_prev": 9.0,
+       "change_pct": -56
+      }
+     ],
+     "generated_by": "claude",
+     "headline": "Abu Dhabi activates 332 public EV chargers as Gulf water infrastructure moves up",
+     "takeaways": [
+      "Electrification reached street level in Abu Dhabi with 332 public charge points and a UAE-China smart transport centre, the most concrete EV evidence since this briefing began.",
+      "Water and utility infrastructure emerged as a new GCC theme: Saudi water PPPs, a proposed GCC water and power grid and a cancelled desalination tender show both momentum and procurement risk.",
+      "Road pipeline news cooled after two record weeks (mobility volume down 30%), while digital twins, drone site data and smart-building ratings extend last week's AI-in-delivery theme."
+     ],
+     "trend_watch": [
+      {
+       "trend": "Transport electrification and smart charging",
+       "status": "rising",
+       "evidence": "Abu Dhabi activated 332 public parking chargers [15]; UAE and China launched a smart transport centre for EV and autonomous mobility [19]."
+      },
+      {
+       "trend": "AI in infrastructure design and construction workflows",
+       "status": "rising",
+       "evidence": "Trimble drone data platform [82], Autodesk Tandem digital twin lessons [74] and DEWA's world-first SPIRE Diamond smart building [155]."
+      },
+      {
+       "trend": "GCC water and utility infrastructure",
+       "status": "new",
+       "evidence": "Saudi SHARAKAT water PPPs [34], GCC water-electricity interconnection study [49] and a cancelled 300 MLD Saudi desalination tender [12]."
+      },
+      {
+       "trend": "Sovereign and energy-major AI build-out in the Gulf",
+       "status": "steady",
+       "evidence": "HUMAIN and Infra agreed $666.7M financing for Saudi AI infrastructure [8], smaller than last week's $2.6B Aramco commitment."
+      },
+      {
+       "trend": "GCC road and transit infrastructure pipeline",
+       "status": "cooling",
+       "evidence": "No major new road awards; Saudi issued 80,775 construction permits in nine months [17]; mobility story volume down 30% versus average."
+      }
+     ],
+     "posts": [
+      {
+       "id": "abudhabiactivates332evchargingpointsinpu",
+       "category": "mobility",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "Abu Dhabi government",
+       "amount_usd_m": null,
+       "headline": "Abu Dhabi activates 332 EV charging points in public parking areas",
+       "summary": "Abu Dhabi has switched on 332 EV charging points across public parking areas, expanding the emirate's public charging network.",
+       "why_it_matters": "Community parks, schools and mosque car parks Aldar builds will increasingly be expected to include charger-ready parking and electrical capacity.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/transport/abu-dhabi-activates-332-ev-charging-points-in-public-parking-areas-1.500743860",
+       "published": "2026-11-11",
+       "coverage": 2,
+       "also_covered_by": [
+        "ARN News Centre"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2Fi8nwvcs5%2Fa87c00fe-aff6-4c0a-8de9-e49f4acd3c0e.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "uaeandchinalaunchsmarttransportcentretod",
+       "category": "mobility",
+       "type": "product",
+       "region": "GCC",
+       "company": "UAE-China smart transport centre",
+       "amount_usd_m": null,
+       "headline": "UAE and China launch smart transport centre for EV and autonomous mobility",
+       "summary": "The UAE and China have launched a joint smart transport centre aimed at accelerating electric vehicle and autonomous mobility development.",
+       "why_it_matters": "Signals future road design requirements for autonomous vehicles and connected infrastructure on government road projects Aldar delivers.",
+       "source": "Fast Company Middle East",
+       "url": "https://fastcompanyme.com/news/uae-and-china-launch-smart-transport-centre-to-drive-ev-and-autonomous-mobility/",
+       "published": "2026-11-12",
+       "coverage": 2,
+       "also_covered_by": [
+        "Logistics Middle East"
+       ],
+       "image": "https://fastcompanyme.com/wp-content/uploads/2026/11/Dubai-launches-UAE-China-Smart-Transport-Centre-to-accelerate-clean-mobility.jpg"
+      },
+      {
+       "id": "humaininfraagree6667mfinancingforsaudiai",
+       "category": "ai",
+       "type": "investment",
+       "region": "GCC",
+       "company": "HUMAIN",
+       "amount_usd_m": 666.7,
+       "headline": "HUMAIN and Infra agree $666.7M financing for Saudi AI infrastructure",
+       "summary": "Saudi AI company HUMAIN and Infra agreed $666.7 million in financing to build AI infrastructure in the Kingdom.",
+       "why_it_matters": "Gulf data-centre build-out competes for contractors, power and materials, affecting cost and capacity for infrastructure delivery.",
+       "source": "Forbes Middle East",
+       "url": "https://www.forbesmiddleeast.com/innovation/artificial-intelligence-machine-learning/infra-humain-sign-financing-agreements-of-up-to-%246667m-for-saudi-ai",
+       "published": "2026-11-09",
+       "coverage": 9,
+       "also_covered_by": [
+        "ASHARQ AL-AWSAT English",
+        "Arabian Business",
+        "TechAfrica News"
+       ],
+       "image": "https://d1epq84pwgteub.cloudfront.net/937b4570d40a444daec5dad08febf84f.jpg"
+      },
+      {
+       "id": "alsheraabecomesworldsfirstbuildingtoachi",
+       "category": "proptech",
+       "type": "trend",
+       "region": "GCC",
+       "company": "DEWA",
+       "amount_usd_m": null,
+       "headline": "DEWA's Al Shera'a is first building to earn SPIRE Diamond smart building rating",
+       "summary": "Dubai Electricity and Water Authority's Al Shera'a headquarters became the world's first building to achieve a SPIRE Diamond smart building rating.",
+       "why_it_matters": "Sets a regional benchmark for smart-building certification that government clients may request for new community facilities.",
+       "source": "www.wam.ae",
+       "url": "https://www.wam.ae/en/article/c37a8qz-shera%25E2%2580%2599a-becomes-world%25E2%2580%2599s-first-building-achieve",
+       "published": "2026-11-10",
+       "coverage": 7,
+       "also_covered_by": [
+        "semivision",
+        "PR Newswire",
+        "Head Topics"
+       ]
+      },
+      {
+       "id": "sharakattransformssaudiarabiaswaterinfra",
+       "category": "sustainability",
+       "type": "deployment",
+       "region": "GCC",
+       "company": "SHARAKAT",
+       "amount_usd_m": null,
+       "headline": "SHARAKAT reshapes Saudi water infrastructure delivery through PPPs",
+       "summary": "SHARAKAT is using public-private partnerships to transform how Saudi Arabia delivers water infrastructure projects.",
+       "why_it_matters": "PPP delivery models for utilities offer a template Aldar could pursue for Abu Dhabi community and utility infrastructure.",
+       "source": "Asian Power",
+       "url": "https://asian-power.com/co-written-partner/event-news/sharakat-transforms-saudi-arabias-water-infrastructure-delivery-through-public-private-partnerships",
+       "published": "2026-11-16",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://asian-power.com/s3/files/styles/opengraph/public/2026-11/shakarat-1200x628px.png?h=131e0991&itok=ERCVSxQK"
+      },
+      {
+       "id": "gccstateslookatregionalwaterelectricityi",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "GCC states",
+       "amount_usd_m": null,
+       "headline": "GCC states study regional water and electricity interconnection network",
+       "summary": "Gulf states are examining a regional network linking water and electricity systems across the GCC.",
+       "why_it_matters": "Cross-border utility links could reshape utility connection planning and resilience standards for large Abu Dhabi community projects.",
+       "source": "Middle East Construction News",
+       "url": "https://meconstructionnews.com/69715/gcc-states-look-at-regional-water-electricity-interconnection-network",
+       "published": "2026-11-10",
+       "coverage": 1,
+       "also_covered_by": []
+      },
+      {
+       "id": "vatechwabags2332croresaudidesalinationpr",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "VA Tech Wabag",
+       "amount_usd_m": null,
+       "headline": "VA Tech Wabag's ₹2,332 crore Saudi desalination tender cancelled",
+       "summary": "A Saudi desalination project tender worth ₹2,332 crore that VA Tech Wabag was pursuing has been cancelled.",
+       "why_it_matters": "A reminder that Gulf utility pipelines can be re-scoped or cancelled, so bid pipelines need contingency.",
+       "source": "ET Infra",
+       "url": "https://infra.economictimes.indiatimes.com/news/construction/va-tech-wabags-2332-crore-saudi-desalination-project-tender-cancelled/135825381",
+       "published": "2026-11-14",
+       "coverage": 5,
+       "also_covered_by": [
+        "TradingView",
+        "Urban Acres",
+        "Business Upturn"
+       ],
+       "image": "https://etimg.etb2bimg.com/thumb/msid-135825381,imgsize-224008,width-1200,height=627,overlay-etinfra,resizemode-75/news/construction/va-tech-wabags-2332-crore-saudi-desalination-project-tender-cancelled.jpg"
+      },
+      {
+       "id": "saudiarabiasconstructionboomministryissu",
+       "category": "construction",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Saudi Ministry",
+       "amount_usd_m": null,
+       "headline": "Saudi Arabia issues 80,775 construction permits in nine months",
+       "summary": "Saudi Arabia's ministry issued 80,775 construction permits in the first nine months, underlining sustained building activity in the Kingdom.",
+       "why_it_matters": "Strong Saudi demand keeps regional contractor, labour and materials markets tight, pressuring Abu Dhabi project costs and schedules.",
+       "source": "ARYnews.tv",
+       "url": "https://arynews.tv/saudi-arabias-construction-boom-ministry-issues-80775-permits-in-nine-months",
+       "published": "2026-11-13",
+       "coverage": 2,
+       "also_covered_by": [
+        "وزارة الصحة السعودية"
+       ],
+       "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Saudi-Municipalities-Ministry.jpg"
+      },
+      {
+       "id": "adnocgasandsnocagreetoassessuaegasinfras",
+       "category": "construction",
+       "type": "trend",
+       "region": "GCC",
+       "company": "ADNOC Gas",
+       "amount_usd_m": null,
+       "headline": "ADNOC Gas and SNOC agree to assess UAE gas infrastructure projects",
+       "summary": "ADNOC Gas and Sharjah National Oil Corporation agreed to evaluate new gas infrastructure projects in the UAE.",
+       "why_it_matters": "New UAE energy infrastructure adds to demand for civil contractors and may intersect with road and utility corridors.",
+       "source": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/news/adnoc-gas-snoc-agree-assess-083332750.html",
+       "published": "2026-11-09",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://s.yimg.com/lo/mysterio/api/1845aba381c7b4ed85e75a5ee823af822767db039b2dab1c04c5b6a4e3aed8c1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Foffshore_technology_431%2F7c445ba23c384e953c2ab6e3da3ca737.jpg"
+      },
+      {
+       "id": "dubaismartcamerascatch27756phoneseatbelt",
+       "category": "mobility",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Dubai Police",
+       "amount_usd_m": null,
+       "headline": "Dubai smart cameras catch 27,756 phone and seat belt violations",
+       "summary": "Dubai's AI-enabled smart cameras recorded 27,756 violations for phone use and unbuckled seat belts, extending automated road enforcement.",
+       "why_it_matters": "Roads Aldar builds may need provisions for camera poles, power and data links for automated enforcement.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/dubai/dubai-smart-cameras-catch-27756-phone-seat-belt-violations-1.500746177",
+       "published": "2026-11-13",
+       "coverage": 1,
+       "also_covered_by": [],
+       "image": "https://media.assettype.com/gulfnews%2F2026-11-13%2Frt3b7cdg%2FDubai-Police-Smart-Traffic-Systems-Detect-27-3.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "aldarheadquartersabudhabiscircularmarvel",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Aldar Properties",
+       "amount_usd_m": null,
+       "headline": "Aldar Headquarters profiled as circular-design sustainability landmark",
+       "summary": "Aldar's Abu Dhabi headquarters is highlighted for circular design that redefines the skyline and sustainability expectations.",
+       "why_it_matters": "Circular-design credentials Aldar already holds can be extended to schools, mosques and community facilities in government projects.",
+       "source": "Gulf News",
+       "url": "https://gulfnews.com/uae/abu-dhabi/aldar-headquarters-abu-dhabis-circular-marvel-redefines-skyline-and-sustainability-1.500746376",
+       "published": "2026-11-09",
+       "coverage": 2,
+       "also_covered_by": [
+        "Engineering News-Record"
+       ],
+       "image": "https://media.assettype.com/gulfnews%2Fimport%2F2022%2F09%2F07%2FStock---Aldar_1831874676e_large.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      },
+      {
+       "id": "emiratesgbchonorsregionalsustainabilityc",
+       "category": "sustainability",
+       "type": "trend",
+       "region": "GCC",
+       "company": "Emirates Green Building Council",
+       "amount_usd_m": null,
+       "headline": "EmiratesGBC honours winners at 14th MENA Green Building Awards",
+       "summary": "The Emirates Green Building Council recognised regional sustainability champions at its 14th MENA Green Building Awards, covered by 25 outlets.",
+       "why_it_matters": "Awards highlight green-building practices and peers that government clients increasingly benchmark community projects against.",
+       "source": "Zawya",
+       "url": "https://www.zawya.com/en/press-release/companies-news/emiratesgbc-honors-regional-sustainability-champions-at-the-14th-mena-green-building-awards-2162644",
+       "published": "2026-11-09",
+       "coverage": 25,
+       "also_covered_by": [
+        "Department of Energy (.gov)",
+        "Urban Acres",
+        "Pro Builder"
+       ],
+       "image": "https://media.zawya.com/prod/images/gm_preview/cf73582f83d4-mena-green-buildings-awards-opening.jpg"
+      },
+      {
+       "id": "komatsuenterspavingmarketwith75mastecdea",
+       "category": "construction",
+       "type": "investment",
+       "region": "North America",
+       "company": "Komatsu",
+       "amount_usd_m": 75,
+       "headline": "Komatsu enters paving market with $75M Astec deal",
+       "summary": "Komatsu is entering the road paving equipment market through a $75 million deal with Astec.",
+       "why_it_matters": "A major equipment maker entering paving could bring more connected, automated paving fleets to road contractors Aldar works with.",
+       "source": "Equipment World",
+       "url": "https://www.equipmentworld.com/manufacturer-news/article/16425368/komatsu-enters-paving-market-with-75m-astec-deal",
+       "published": "2026-11-12",
+       "coverage": 2,
+       "also_covered_by": [
+        "Construction Briefing"
+       ]
+      },
+      {
+       "id": "trimbleshowsnewconnectprojectreviewabili",
+       "category": "construction",
+       "type": "product",
+       "region": "Global",
+       "company": "Trimble",
+       "amount_usd_m": null,
+       "headline": "Trimble debuts WorksManager drone data platform and new project review tools",
+       "summary": "Trimble showed new Connect project review capabilities and launched WorksManager, a platform for managing drone survey data on construction sites.",
+       "why_it_matters": "Drone survey data management could speed progress tracking and quantity checks on Aldar's road and cycle track sites.",
+       "source": "Engineering News-Record",
+       "url": "https://www.enr.com/articles/64256-trimble-shows-new-connect-project-review-abilities-debuts",
+       "published": "2026-11-10",
+       "coverage": 5,
+       "also_covered_by": [
+        "PR Newswire",
+        "Yahoo Finance",
+        "Bioengineer.org"
+       ],
+       "image": "https://www.enr.com/ext/resources/2026/11/10/Trimble-WorksManager-Drone-screengrab-2-900.jpg?height=635&t=1794321199&width=1200"
+      },
+      {
+       "id": "autodesktandemwhatearlydigitaltwindeploy",
+       "category": "proptech",
+       "type": "deployment",
+       "region": "North America",
+       "company": "Autodesk",
+       "amount_usd_m": null,
+       "headline": "Autodesk shares lessons from early Tandem digital twin deployments",
+       "summary": "Autodesk outlines what early users of its Tandem digital twin platform learned about where operational digital twins deliver real value.",
+       "why_it_matters": "Practical lessons help Aldar decide how to hand over schools, parks and facilities with useful digital twins to government clients.",
+       "source": "Autodesk",
+       "url": "https://www.autodesk.com/autodesk-university/ja/class/Autodesk-Tandem-What-Early-Digital-Twin-Deployments-Taught-Us-About-Real-Value-2026",
+       "published": "2026-11-11",
+       "coverage": 6,
+       "also_covered_by": [
+        "Petri IT Knowledgebase",
+        "The Fast Mode",
+        "BBC"
+       ]
+      },
+      {
+       "id": "ferrovialwins538mtexaswaterproject",
+       "category": "sustainability",
+       "type": "deployment",
+       "region": "North America",
+       "company": "Ferrovial",
+       "amount_usd_m": 538,
+       "headline": "Ferrovial wins $538M Texas water reclamation project",
+       "summary": "Ferrovial subsidiary Webber will deliver a $538 million water reclamation project in Fort Worth, the firm's largest US water infrastructure job.",
+       "why_it_matters": "Shows global contractors scaling into water reuse, a capability Aldar may need for irrigation of parks and community landscaping.",
+       "source": "Construction Dive",
+       "url": "https://www.constructiondive.com/news/ferrovial-wins-538m-texas-water-project/874640/",
+       "published": "2026-11-13",
+       "coverage": 1,
+       "also_covered_by": []
+      }
+     ],
+     "viral": [
+      {
+       "platform": "Web Summit Lisbon / Euronews",
+       "date": "2026-11-09",
+       "title": "Lisbon Web Summit 2026 opens with humanoid robot speakers and record Chinese delegation",
+       "category": "robotics",
+       "views_reported": "Not verified",
+       "views_source": "Euronews reported about 70,000 event participants and an opening audience of up to 12,000; these are event attendance figures, not views of the robot content.",
+       "what_shows": "Nine AgiBot humanoids danced in sync at the opening, and humanoids appeared as official speakers for the first time. Galbot showed a wheeled two-arm robot it says is designed for shops, pharmacies and factories.",
+       "what_behind": "This was the largest Chinese robot delegation at Web Summit so far, but the evidence is stage demos only, with no deployment data. Tesla's Optimus was reportedly remote-controlled by a person during its November Austin demo.",
+       "checks": {
+        "available": "unknown",
+        "corroborated": "no",
+        "deployed": "unknown",
+        "scaled": "no",
+        "gcc": "unknown"
+       },
+       "verdict": "hype",
+       "fit": "Low",
+       "aldar_fit_area": "Possibly long-term facilities management at handed-over community buildings; nothing for roads or sitework.",
+       "action": "Ignore",
+       "leadership_line": "The humanoid demos were stage shows, some remote-controlled, and none is close to working on a road or villa site.",
+       "assessed_from": "Media coverage of the event only",
+       "video_url": "https://www.euronews.com/video/2026/11/13/portugal-humanoid-robots-take-centre-stage-at-web-summit-2026",
+       "corroboration": [
+        {
+         "label": "Euronews, 9 Nov",
+         "url": "https://www.euronews.com/2026/11/09/lisbon-web-summit-2026-opens-with-humanoid-robot-speakers-and-record-chinese-delegation"
+        },
+        {
+         "label": "Euronews, Chinese robots take the stage",
+         "url": "https://www.euronews.com/2026/11/09/web-summit-lisbon-2026-chinas-robotos-take-to-the-stage-as-tech-conference-launches"
+        },
+        {
+         "label": "RusTourismNews, Storm Charles rescheduling",
+         "url": "https://www.rustourismnews.com/2026/11/12/lisbon-web-summit-returns-november-12-with-rescheduled-talks-after-storm-charles/"
+        },
+        {
+         "label": "Interesting Engineering, Optimus teleoperation",
+         "url": "https://interestingengineering.com/ai-robotics/what-could-teslas-optimus-humanoid-robot-actually-do-in-2027"
+        }
+       ]
+      },
+      {
+       "platform": "Press (Bloomberg, TNW)",
+       "date": "2026-11-10",
+       "title": "Path Robotics raises $300m at a $2.45bn valuation for welding AI",
+       "category": "construction",
+       "views_reported": "Not verified",
+       "views_source": "No reach figures found",
+       "what_shows": "Path raised a $300M Series E led by Georgian at a $2.45bn valuation. Its new Rove product puts the Obsidian welding AI on a Boston Dynamics four-legged robot, due to work on shipyards and construction sites next year.",
+       "what_behind": "Founded 2018, Path has raised over $610M. Named customers are HII, Lockheed Martin and Saronic, plus a $600M production agreement with HII. Claims of 17-fold revenue growth and 50 preorders are company statements. Rove is still a promise.",
+       "checks": {
+        "available": "no",
+        "corroborated": "yes",
+        "deployed": "yes",
+        "scaled": "unknown",
+        "gcc": "unknown"
+       },
+       "verdict": "watch",
+       "fit": "Medium",
+       "aldar_fit_area": "Steel fabrication suppliers for footbridges, shade structures and community buildings; weld quality checks.",
+       "action": "Watch",
+       "leadership_line": "Path's welding robots are proven in factories, but its site robots won't arrive until 2027, so this matters first to our steel suppliers.",
+       "assessed_from": "Press coverage, with company claims marked as such",
+       "video_url": "",
+       "corroboration": [
+        {
+         "label": "TNW",
+         "url": "https://thenextweb.com/news/path-robotics-300m-series-e-2-45bn-valuation"
+        }
+       ]
+      }
+     ],
+     "challengers": [
+      {
+       "name": "Bedrock Robotics",
+       "category": "robotics",
+       "what": "Self-driving retrofit kit for existing excavators, doing paid work on live US sites with no operator in the cab since mid-August.",
+       "scores": {
+        "funding": 4,
+        "customers": 4,
+        "scale": 2,
+        "partners": 3,
+        "gcc": 0
+       },
+       "why": "Targets earthworks and trenching for roads and plots; named customers; $600M raised at $4.1bn. Machine count undisclosed, no GCC plan.",
+       "source": {
+        "label": "TNW",
+        "url": "https://thenextweb.com/news/bedrock-robotics-600m-series-c-4-1bn-valuation"
+       },
+       "total": 13,
+       "verdict": "watch"
+      },
+      {
+       "name": "Shackleton AI",
+       "category": "ai",
+       "what": "AI operating system that runs development and construction workflows.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 2,
+        "partners": 2,
+        "gcc": 0
+       },
+       "why": "Could help oversee government project portfolios; says it manages over $1B of project value. $5M seed, but no named customers.",
+       "source": {
+        "label": "CFOtech",
+        "url": "https://cfotech.news/story/shackleton-ai-lands-usd-5-million-for-construction-platform"
+       },
+       "total": 5,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Archiboost AI",
+       "category": "construction",
+       "what": "Reviews construction drawings for errors, omissions and clashes before they become RFIs and change orders.",
+       "scores": {
+        "funding": 1,
+        "customers": 0,
+        "scale": 0,
+        "partners": 1,
+        "gcc": 0
+       },
+       "why": "Possible low-risk pilot for reviewing consultant design packages; raised $6.2M. Support for Abu Dhabi codes unknown; seen only in a search snippet.",
+       "source": {
+        "label": "Bricks & Bytes",
+        "url": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-9th-nov-2026/"
+       },
+       "total": 2,
+       "verdict": "ignore"
+      },
+      {
+       "name": "Ecopath",
+       "category": "sustainability",
+       "what": "Indian startup making zero-cement concrete; raised a Rs 2.25 crore seed round.",
+       "scores": {
+        "funding": 0,
+        "customers": 0,
+        "scale": 0,
+        "partners": 0,
+        "gcc": 0
+       },
+       "why": "Worth learning about, not piloting: low-carbon concrete could suit kerbs, road furniture and villas. Evidence very thin.",
+       "source": {
+        "label": "Bricks & Bytes",
+        "url": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-9th-nov-2026/"
+       },
+       "total": 0,
+       "verdict": "ignore"
+      }
+     ],
+     "matrix": [
+      {
+       "category": "construction",
+       "readiness": 55,
+       "relevance": 90,
+       "hype": 65,
+       "substance": 55,
+       "reason": "Robotics funding up fourfold; Bedrock doing paid work, US only."
+      },
+      {
+       "category": "ai",
+       "readiness": 60,
+       "relevance": 70,
+       "hype": 90,
+       "substance": 45,
+       "reason": "Many seed rounds; vendor benchmark shows weak AI quantity takeoffs."
+      },
+      {
+       "category": "robotics",
+       "readiness": 30,
+       "relevance": 60,
+       "hype": 90,
+       "substance": 35,
+       "reason": "Humanoids are stage shows; retrofitted site machines are real story."
+      },
+      {
+       "category": "mobility",
+       "readiness": 55,
+       "relevance": 75,
+       "hype": 70,
+       "substance": 50,
+       "reason": "Self-driving vehicles moving from trials to passenger services."
+      },
+      {
+       "category": "sustainability",
+       "readiness": 65,
+       "relevance": 75,
+       "hype": 55,
+       "substance": 65,
+       "reason": "Low-carbon materials maturing; this month's startups are early-stage."
+      },
+      {
+       "category": "proptech",
+       "readiness": 70,
+       "relevance": 35,
+       "hype": 45,
+       "substance": 60,
+       "reason": "Mature, relevant mainly after community facilities handover."
+      },
+      {
+       "category": "fintech",
+       "readiness": 60,
+       "relevance": 35,
+       "hype": 35,
+       "substance": 55,
+       "reason": "PPPs matter; ADPIC signed five MoUs with German firms."
+      },
+      {
+       "category": "work_edu",
+       "readiness": 50,
+       "relevance": 50,
+       "hype": 40,
+       "substance": 45,
+       "reason": "Skilled trades shortage, including welders, is driving automation."
+      },
+      {
+       "category": "retail",
+       "readiness": 70,
+       "relevance": 10,
+       "hype": 40,
+       "substance": 60,
+       "reason": "Little bearing on infrastructure delivery."
+      },
+      {
+       "category": "frontier",
+       "readiness": 10,
+       "relevance": 15,
+       "hype": 70,
+       "substance": 15,
+       "reason": "No evidence near the site."
+      }
+     ],
+     "research_meta": {
+      "searches": 10,
+      "sources": 88
+     }
+    }
+   }
+  },
   {
    "id": "2026-W46",
    "label": "Week 46 · 9 Nov 2026",
